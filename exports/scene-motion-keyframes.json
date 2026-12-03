@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "tool": "星火工坊 · 场景环境动效工具",
+    "toolVersion": "1.0.0",
+    "projectName": "营地篝火 · 循环动效",
+    "exportedAt": "2026-12-04T00:00:00.000Z",
+    "schema": 1
+  },
+  "loop": {
+    "durationSec": 2,
+    "fps": 30,
+    "totalFrames": 60,
+    "mode": "repeat",
+    "seamAligned": true
+  },
+  "rhythm": {
+    "cyclesPerLoop": 3,
+    "beatsPerLoop": 6,
+    "beatFrames": 10,
+    "cycleHz": 1.5,
+    "bpm": 180,
+    "linked": true
+  },
+  "scene": {
+    "designSize": {
+      "width": 960,
+      "height": 540
+    },
+    "objects": {
+      "fire": {
+        "id": "fire",
+        "name": "篝火",
+        "type": "campfire",
+        "x": 312,
+        "y": 470,
+        "scale": 1,
+        "glowRadius": 150,
+        "flameScale": 1
+      },
+      "flag": {
+        "id": "flag",
+        "name": "战旗",
+        "type": "flag",
+        "x": 700,
+        "y": 470,
+        "scale": 1,
+        "poleHeight": 236,
+        "width": 150,
+        "height": 96,
+        "spatialCycles": 1.6
+      }
+    }
+  },
+  "tracks": [
+    {
+      "id": "fire.brightness",
+      "target": "fire",
+      "property": "brightness",
+      "label": "火光亮度",
+      "unit": "%",
+      "kind": "amp",
+      "domain": {
+        "min": 0,
+        "max": 1
+      },
+      "interpolation": "smooth",
+      "seamAligned": true,
+      "keyframes": [
+        {
+          "frame": 0,
+          "timeSec": 0,
+          "value": 0.72,
+          "percent": 72
+        },
+        {
+          "frame": 4,
+          "timeSec": 0.1333,
+          "value": 0.95,
+          "percent": 95
+        },
+        {
+          "frame": 8,
+          "timeSec": 0.2667,
+          "value": 0.61,
+          "percent": 61
+        },
+        {
+          "frame": 12,
+          "timeSec": 0.4,
+          "value": 0.88,
+          "percent": 88
+        },
+        {
+          "frame": 17,
+          "timeSec": 0.5667,
+          "value": 0.55,
+          "percent": 55
+        },
+        {
+          "frame": 22,
+          "timeSec": 0.7333,
+          "value": 0.92,
+          "percent": 92
+        },
+        {
+          "frame": 27,
+          "timeSec": 0.9,
+          "value": 0.66,
+          "percent": 66
+        },
+        {
+          "frame": 31,
+          "timeSec": 1.0333,
+          "value": 1,
+          "percent": 100
+        },
+        {
+          "frame": 36,
+          "timeSec": 1.2,
+          "value": 0.7,
+          "percent": 70
+        },
+        {
+          "frame": 41,
+          "timeSec": 1.3667,
+          "value": 0.86,
+          "percent": 86
+        },
+        {
+          "frame": 46,
+          "timeSec": 1.5333,
+          "value": 0.58,
+          "percent": 58
+        },
+        {
+          "frame": 52,
+          "timeSec": 1.7333,
+          "value": 0.9,
+          "percent": 90
+        },
+        {
+          "frame": 56,
+          "timeSec": 1.8667,
+          "value": 0.78,
+          "percent": 78
+        },
+        {
+          "frame": 59,
+          "timeSec": 1.9667,
+          "value": 0.72,
+          "percent": 72
+        }
+      ]
+    },
+    {
+      "id": "flag.amplitude",
+      "target": "flag",
+      "property": "amplitude",
+      "label": "旗帜摆动幅度",
+      "unit": "%",
+      "kind": "amp",
+      "domain": {
+        "min": 0,
+        "max": 1
+      },
+      "interpolation": "smooth",
+      "seamAligned": true,
+      "keyframes": [
+        {
+          "frame": 0,
+          "timeSec": 0,
+          "value": 0.55,
+          "percent": 55
+        },
+        {
+          "frame": 6,
+          "timeSec": 0.2,
+          "value": 0.78,
+          "percent": 78
+        },
+        {
+          "frame": 12,
+          "timeSec": 0.4,
+          "value": 0.62,
+          "percent": 62
+        },
+        {
+          "frame": 18,
+          "timeSec": 0.6,
+          "value": 0.92,
+          "percent": 92
+        },
+        {
+          "frame": 26,
+          "timeSec": 0.8667,
+          "value": 0.7,
+          "percent": 70
+        },
+        {
+          "frame": 34,
+          "timeSec": 1.1333,
+          "value": 0.85,
+          "percent": 85
+        },
+        {
+          "frame": 42,
+          "timeSec": 1.4,
+          "value": 0.6,
+          "percent": 60
+        },
+        {
+          "frame": 50,
+          "timeSec": 1.6667,
+          "value": 0.8,
+          "percent": 80
+        },
+        {
+          "frame": 59,
+          "timeSec": 1.9667,
+          "value": 0.55,
+          "percent": 55
+        }
+      ]
+    },
+    {
+      "id": "flag.phase",
+      "target": "flag",
+      "property": "phase",
+      "label": "旗帜摆动相位",
+      "unit": "°",
+      "kind": "phase",
+      "domain": {
+        "min": 0,
+        "max": 360
+      },
+      "interpolation": "linear",
+      "seamAligned": true,
+      "keyframes": [
+        {
+          "frame": 0,
+          "timeSec": 0,
+          "value": 0,
+          "phaseDeg": 0
+        },
+        {
+          "frame": 10,
+          "timeSec": 0.3333,
+          "value": 40,
+          "phaseDeg": 40
+        },
+        {
+          "frame": 20,
+          "timeSec": 0.6667,
+          "value": 90,
+          "phaseDeg": 90
+        },
+        {
+          "frame": 30,
+          "timeSec": 1,
+          "value": 150,
+          "phaseDeg": 150
+        },
+        {
+          "frame": 40,
+          "timeSec": 1.3333,
+          "value": 220,
+          "phaseDeg": 220
+        },
+        {
+          "frame": 50,
+          "timeSec": 1.6667,
+          "value": 300,
+          "phaseDeg": 300
+        },
+        {
+          "frame": 59,
+          "timeSec": 1.9667,
+          "value": 360,
+          "phaseDeg": 360
+        }
+      ]
+    }
+  ],
+  "runtimeFormulas": {
+    "fireBrightness": "brightnessMul(frame) = sample(fire.brightness, frame)；火光视觉 = 基础光强 × (0.45 + 0.95*brightness)，并叠加 2 个高频正弦抖（频率取循环整数倍以保证循环）",
+    "flagAmplitude": "ampPx(frame) = 6 + sample(flag.amplitude, frame) * 40；旗面横向波位移 y(u,f) = ampPx * sin(2π*(cyclesPerLoop*f/N) + phaseRad(f) + u*spatialCycles*2π) * (0.15 + 0.85*u)（u=0 旗杆侧微动、u=1 旗梢最大）",
+    "flagPhase": "phaseRad(frame) = sample(flag.phase, frame) * π/180；相位关键帧驱动波峰沿旗面推进",
+    "rhythmLock": "火光闪烁与旗帜摆动共用 cyclesPerLoop 节奏时钟；两者每循环起伏次数相同，禁止各自使用独立频率",
+    "loopWrap": "帧域 [0, 59]，播放到第 59 帧后回到第 0 帧；采样按循环区间插值，首尾关键帧幅度已对齐"
+  },
+  "stateMachine": {
+    "initialState": "ENV_LOOP",
+    "states": [
+      {
+        "id": "BOOT",
+        "description": "场景加载 / 资源就绪，静态展示场景（火光与旗静止或淡入）"
+      },
+      {
+        "id": "ENV_LOOP",
+        "description": "环境循环播放：火光闪烁 + 旗帜摆动，2 秒无缝循环"
+      },
+      {
+        "id": "FIRE_BURST",
+        "description": "剧情/交互触发的火光增强（可选），从 ENV_LOOP 过渡进入"
+      },
+      {
+        "id": "FLAG_GUST",
+        "description": "阵风事件：旗帜幅度短暂拉高后回落（可选）"
+      },
+      {
+        "id": "PAUSED",
+        "description": "暂停 / 过场冻结"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "BOOT",
+        "to": "ENV_LOOP",
+        "durationMs": 400,
+        "easing": "easeOutCubic",
+        "note": "场景淡入后启动循环；过渡期间把各轨道采样权重从静态值 lerp 到关键帧曲线"
+      },
+      {
+        "from": "ENV_LOOP",
+        "to": "FIRE_BURST",
+        "durationMs": 180,
+        "easing": "easeOutQuad",
+        "note": "火光亮度乘区向 1.35 过渡；不要重置时间轴相位，保持循环时钟连续"
+      },
+      {
+        "from": "FIRE_BURST",
+        "to": "ENV_LOOP",
+        "durationMs": 450,
+        "easing": "easeInOutCubic",
+        "note": "回落至导出的火光亮度曲线；结束点对齐循环内最近的节奏网格"
+      },
+      {
+        "from": "ENV_LOOP",
+        "to": "FLAG_GUST",
+        "durationMs": 250,
+        "easing": "easeOutSine",
+        "note": "旗帜幅度包络临时 ×1.6，相位时钟不变"
+      },
+      {
+        "from": "FLAG_GUST",
+        "to": "ENV_LOOP",
+        "durationMs": 700,
+        "easing": "easeInOutSine",
+        "note": "阵风衰减回基准幅度曲线，建议跨 1~2 个循环周期完成，避免跳变"
+      },
+      {
+        "from": "ENV_LOOP",
+        "to": "PAUSED",
+        "durationMs": 120,
+        "easing": "linear",
+        "note": "冻结当前帧；恢复时从冻结帧继续，不要归零"
+      }
+    ]
+  },
+  "handoff": {
+    "forProgrammer": [
+      "循环时长 2s @ 30fps = 60 帧；时间轴帧号与引擎帧一一对应，建议引擎以帧为单位驱动。",
+      "三条轨道均为关键帧曲线，按文档中的插值方式（smooth=Catmull-Rom / linear）采样；运行时每帧调用 sampleTrack 等价逻辑。",
+      "节奏锁定 cyclesPerLoop=3（1.50Hz 共用运动时钟）、节拍网格 6 格/循环（网格密度 180 格/分）；火光与旗帜必须共用此时钟。",
+      "循环接缝已做首尾幅度对齐；请勿在运行时对曲线做会破坏周期性的随机扰动，高频抖动物理量请使用循环整数倍频率。",
+      "状态机过渡时长见 stateMachine.transitions，过渡用权重混合而非切换轨道；过渡结束后回到 ENV_LOOP 曲线。",
+      "场景对象坐标为 960×540 设计坐标系下的锚点（对象原点/地面点），引擎按实际画布等比缩放。"
+    ],
+    "forLeadArtist": [
+      "场景布局：篝火位于左侧、战旗位于右侧，两者锚点坐标见 scene.objects；改动位置后动效关键帧随锚点自动跟随，无需重调。",
+      "循环固定 2 秒；任何单帧幅度调整都应检查首尾帧一致（工具内“首尾对齐”按钮可一键处理）。",
+      "火光与旗帜节奏共用 3 周期/循环的时钟：火光的明灭峰与旗帜的摆动峰在时间轴上按同一网格排布，不要把某一条调成明显更快/更慢。",
+      "幅度建议控制在 0.2~1.0 区间：火光低于 0.3 会像熄灭，旗帜高于 0.95 会出现布料穿帮。",
+      "后续美术微调直接在工具内改关键帧并重新导出本文件；程序以最新导出 JSON 为准挂状态机。"
+    ]
+  }
+}
