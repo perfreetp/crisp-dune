@@ -16,3 +16,7 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+tests/e2e/shots/
+tests/smoke-export.svg
+*.log

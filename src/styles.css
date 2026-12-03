@@ -1,0 +1,33 @@
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@expo-google-fonts/noto-serif-sc/400Regular/NotoSerifSC_400Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('@expo-google-fonts/noto-serif-sc/600SemiBold/NotoSerifSC_600SemiBold.ttf') format('truetype');
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #e9ecf0;
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+app-shell {
+  display: block;
+  height: 100vh;
+}
+
+/* 弹窗组件挂到 document.body，需要全局字体回退 */
+overlay-dialog, detail-loupe, validation-panel, geometry-editor {
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
