@@ -1,0 +1,153 @@
+/* ===== 全局基础与主题 ===== */
+:root {
+  --brand-primary: #2f7cf6;
+  --brand-primary-dark: #1d4ed8;
+  --brand-bg: #eef3fb;
+  --ink-1: #0f274d;
+  --ink-2: #334155;
+  --ink-3: #64748b;
+  --ink-4: #94a3b8;
+  --line: #e4e9f2;
+  --ok: #2f8f46;
+  --warn: #d48806;
+  --danger: #d9363e;
+
+  /* Element Plus 主题色对齐 */
+  --el-color-primary: #2f7cf6;
+  --el-color-primary-light-3: #6ea0f9;
+  --el-color-primary-light-5: #9bbdfb;
+  --el-color-primary-light-7: #c8dbfd;
+  --el-color-primary-light-8: #dce8fe;
+  --el-color-primary-light-9: #eef4ff;
+  --el-color-primary-dark-2: #1f63d6;
+  --el-border-radius-base: 6px;
+  --el-font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--el-font-family);
+  color: var(--ink-2);
+  background: #e9eef6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 通用滚动条 */
+.scroll-page::-webkit-scrollbar,
+.order-list::-webkit-scrollbar,
+.building-bars::-webkit-scrollbar,
+.act-timeline::-webkit-scrollbar,
+.fail-list::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-page::-webkit-scrollbar-thumb,
+.order-list::-webkit-scrollbar-thumb,
+.building-bars::-webkit-scrollbar-thumb,
+.act-timeline::-webkit-scrollbar-thumb,
+.fail-list::-webkit-scrollbar-thumb {
+  background: #c6ccd8;
+  border-radius: 8px;
+}
+.scroll-page::-webkit-scrollbar-track,
+.order-list::-webkit-scrollbar-track,
+.building-bars::-webkit-scrollbar-track,
+.act-timeline::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Element 细节微调 */
+.el-card {
+  border-color: var(--line);
+}
+.el-card__header {
+  border-bottom-color: var(--line);
+}
+.el-table {
+  --el-table-border-color: #e8edf5;
+  --el-table-header-bg-color: #f5f7fc;
+}
+.el-table th.el-table__cell {
+  color: #334155;
+  font-weight: 600;
+}
+.el-button {
+  font-weight: 500;
+}
+.el-drawer__header {
+  margin-bottom: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-1);
+  font-weight: 700;
+}
+.el-dialog__title {
+  color: var(--ink-1);
+  font-weight: 700;
+}
+.el-tag {
+  font-weight: 500;
+}
+.el-pagination {
+  --el-pagination-button-width: 30px;
+}
+
+/* 页面通用滚动容器 */
+.scroll-page {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* 加载旋转 */
+.is-loading {
+  animation: crp-spin 1s linear infinite;
+}
+@keyframes crp-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 数字等宽 */
+.mono,
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 路由切换淡入 */
+.app-main > * {
+  animation: crp-fade 0.18s ease;
+}
+@keyframes crp-fade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 小屏兜底 */
+@media (max-width: 768px) {
+  .filter-bar {
+    gap: 8px;
+  }
+}
