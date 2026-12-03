@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026/12/4 04:29:24",
+  "tool": "Playwright + 系统 Chrome Headless（1440×900，本机，API 延迟 250ms，3 次中位）",
+  "runs": 3,
+  "optimized": {
+    "fcp": 156,
+    "lcp": 524,
+    "domReady": 91,
+    "load": 144,
+    "domNodes": 830,
+    "jsKb": 159,
+    "jsCount": 5,
+    "samples": [
+      {
+        "fcp": 1300,
+        "lcp": 1900,
+        "domReady": 98,
+        "load": 105,
+        "domNodes": 830,
+        "jsKb": 159,
+        "jsCount": 5
+      },
+      {
+        "fcp": 156,
+        "lcp": 508,
+        "domReady": 91,
+        "load": 146,
+        "domNodes": 830,
+        "jsKb": 159,
+        "jsCount": 5
+      },
+      {
+        "fcp": 156,
+        "lcp": 524,
+        "domReady": 90,
+        "load": 144,
+        "domNodes": 830,
+        "jsKb": 159,
+        "jsCount": 5
+      }
+    ]
+  },
+  "baseline": {
+    "fcp": 180,
+    "lcp": 180,
+    "domReady": 165,
+    "load": 165,
+    "domNodes": 2444,
+    "jsKb": 213,
+    "jsCount": 1,
+    "samples": [
+      {
+        "fcp": 220,
+        "lcp": 220,
+        "domReady": 169,
+        "load": 169,
+        "domNodes": 2444,
+        "jsKb": 213,
+        "jsCount": 1
+      },
+      {
+        "fcp": 172,
+        "lcp": 172,
+        "domReady": 152,
+        "load": 153,
+        "domNodes": 2444,
+        "jsKb": 213,
+        "jsCount": 1
+      },
+      {
+        "fcp": 180,
+        "lcp": 180,
+        "domReady": 165,
+        "load": 165,
+        "domNodes": 2444,
+        "jsKb": 213,
+        "jsCount": 1
+      }
+    ]
+  }
+}

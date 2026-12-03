@@ -1,0 +1,249 @@
+{
+  "generatedAt": "2026/12/4 04:34:48",
+  "generator": "scripts/bundle-report.mjs",
+  "note": "体积为本地构建产物实测；gzip 为 level-9 估算；路由 chunk 仅在访问对应路由时加载",
+  "summary": {
+    "totalJsKb": 225.9,
+    "totalJsGzipKb": 90.1,
+    "totalCssKb": 60,
+    "entryJsKb": 22.3,
+    "entryGzipKb": 9,
+    "vendorKb": 111.4,
+    "vendorGzipKb": 43.3,
+    "routeCount": 8,
+    "routeKb": 76.7,
+    "routeGzipKb": 30.2,
+    "firstScreenGzipKb": 59.6,
+    "firstScreenRawKb": 154,
+    "entryCssKb": 0
+  },
+  "chunks": [
+    {
+      "name": "vendor-vue",
+      "label": "Vue 3 + Vue Router + Pinia 公共依赖",
+      "kind": "vendor",
+      "route": "",
+      "file": "assets/vendor-vue-DObOrmhv.js",
+      "rawKb": 111.4,
+      "gzipKb": 43.3,
+      "cssKb": 0
+    },
+    {
+      "name": "index",
+      "label": "应用入口 main.js（Pinia / Router / 全局样式引导）",
+      "kind": "entry",
+      "route": "",
+      "file": "assets/index-OHiaCcHX.js",
+      "rawKb": 22.3,
+      "gzipKb": 9,
+      "cssKb": 21.8
+    },
+    {
+      "name": "HomeView",
+      "label": "工作台首页",
+      "kind": "route",
+      "route": "/",
+      "file": "assets/HomeView-BOSwGRrc.js",
+      "rawKb": 20.3,
+      "gzipKb": 7.3,
+      "cssKb": 14.1
+    },
+    {
+      "name": "FormulaEditorView",
+      "label": "配方编辑（建单/配比/工艺）",
+      "kind": "route",
+      "route": "/formulas/new · /:id/edit",
+      "file": "assets/FormulaEditorView-DOZ2Gkue.js",
+      "rawKb": 15.8,
+      "gzipKb": 5.9,
+      "cssKb": 3.6
+    },
+    {
+      "name": "DeliveryDetailView",
+      "label": "交付单详情（客户确认）",
+      "kind": "route",
+      "route": "/deliveries/:id",
+      "file": "assets/DeliveryDetailView-CQCRMPTV.js",
+      "rawKb": 13.4,
+      "gzipKb": 4.8,
+      "cssKb": 5.4
+    },
+    {
+      "name": "FormulaDetailView",
+      "label": "配方详情（审核操作）",
+      "kind": "route",
+      "route": "/formulas/:id",
+      "file": "assets/FormulaDetailView-i2hq8lC0.js",
+      "rawKb": 12.2,
+      "gzipKb": 4.5,
+      "cssKb": 4.6
+    },
+    {
+      "name": "ReviewDialog",
+      "label": "共享模块 · ReviewDialog",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/ReviewDialog-DS94ckHg.js",
+      "rawKb": 5.4,
+      "gzipKb": 2.7,
+      "cssKb": 1.8
+    },
+    {
+      "name": "QcReviewView",
+      "label": "品控审核队列",
+      "kind": "route",
+      "route": "/qc",
+      "file": "assets/QcReviewView-D-rjystx.js",
+      "rawKb": 5.6,
+      "gzipKb": 2.6,
+      "cssKb": 1.9
+    },
+    {
+      "name": "FormulaLibraryView",
+      "label": "配方库（虚拟滚动）",
+      "kind": "route",
+      "route": "/formulas",
+      "file": "assets/FormulaLibraryView-uYmJcH1S.js",
+      "rawKb": 4.5,
+      "gzipKb": 2.3,
+      "cssKb": 1.8
+    },
+    {
+      "name": "DeliveryListView",
+      "label": "交付记录（虚拟滚动）",
+      "kind": "route",
+      "route": "/deliveries",
+      "file": "assets/DeliveryListView-L16VOnhJ.js",
+      "rawKb": 4.2,
+      "gzipKb": 2.2,
+      "cssKb": 2.1
+    },
+    {
+      "name": "VirtualList",
+      "label": "共享模块 · VirtualList",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/VirtualList-CIsmJg48.js",
+      "rawKb": 3.3,
+      "gzipKb": 1.5,
+      "cssKb": 0.5
+    },
+    {
+      "name": "LazyImage",
+      "label": "共享模块 · LazyImage",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/LazyImage-hKEvhzVM.js",
+      "rawKb": 1.9,
+      "gzipKb": 1,
+      "cssKb": 0.6
+    },
+    {
+      "name": "Timeline",
+      "label": "共享模块 · Timeline",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/Timeline-B0JeyPMp.js",
+      "rawKb": 1.7,
+      "gzipKb": 0.9,
+      "cssKb": 1.6
+    },
+    {
+      "name": "usePagedList",
+      "label": "共享模块 · usePagedList",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/usePagedList-DLm1214l.js",
+      "rawKb": 1.8,
+      "gzipKb": 0.8,
+      "cssKb": 0
+    },
+    {
+      "name": "format",
+      "label": "共享模块 · format",
+      "kind": "shared",
+      "route": "",
+      "file": "assets/format-DIvcNYhX.js",
+      "rawKb": 1.4,
+      "gzipKb": 0.7,
+      "cssKb": 0
+    },
+    {
+      "name": "NotFoundView",
+      "label": "404 页面",
+      "kind": "route",
+      "route": "*",
+      "file": "assets/NotFoundView-Dd8W-knP.js",
+      "rawKb": 0.7,
+      "gzipKb": 0.6,
+      "cssKb": 0.2
+    }
+  ],
+  "css": [
+    {
+      "file": "assets/DeliveryDetailView-CLh0li77.css",
+      "rawKb": 5.4,
+      "gzipKb": 1.4
+    },
+    {
+      "file": "assets/DeliveryListView-CGo0FNcH.css",
+      "rawKb": 2.1,
+      "gzipKb": 0.7
+    },
+    {
+      "file": "assets/FormulaDetailView-CbEqtMV6.css",
+      "rawKb": 4.6,
+      "gzipKb": 1.2
+    },
+    {
+      "file": "assets/FormulaEditorView-CoW52-PD.css",
+      "rawKb": 3.6,
+      "gzipKb": 1
+    },
+    {
+      "file": "assets/FormulaLibraryView-Csd2SlSq.css",
+      "rawKb": 1.8,
+      "gzipKb": 0.6
+    },
+    {
+      "file": "assets/HomeView-BMlMeH_O.css",
+      "rawKb": 14.1,
+      "gzipKb": 3.1
+    },
+    {
+      "file": "assets/index-Ck2TIg0P.css",
+      "rawKb": 21.8,
+      "gzipKb": 5.5
+    },
+    {
+      "file": "assets/LazyImage-BA08Z94n.css",
+      "rawKb": 0.6,
+      "gzipKb": 0.3
+    },
+    {
+      "file": "assets/NotFoundView-BVtwzkHN.css",
+      "rawKb": 0.2,
+      "gzipKb": 0.1
+    },
+    {
+      "file": "assets/QcReviewView-DOXSQ-kX.css",
+      "rawKb": 1.9,
+      "gzipKb": 0.6
+    },
+    {
+      "file": "assets/ReviewDialog-BbZW_u1c.css",
+      "rawKb": 1.8,
+      "gzipKb": 0.6
+    },
+    {
+      "file": "assets/Timeline-C5HNPVzB.css",
+      "rawKb": 1.6,
+      "gzipKb": 0.6
+    },
+    {
+      "file": "assets/VirtualList-D2H0cxVW.css",
+      "rawKb": 0.5,
+      "gzipKb": 0.3
+    }
+  ]
+}

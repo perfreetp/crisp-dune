@@ -1,0 +1,21 @@
+{
+  "name": "recipe-trial-delivery-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "食品配方研发与客户品控交付系统：Vue3 + Pinia + Vue Router + Express + SQLite",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix web",
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build && node scripts/bundle-report.mjs",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

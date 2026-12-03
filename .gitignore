@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# runtime data & build output
+server/data/
+web/dist/
+
+# verification screenshots
+.verify/
