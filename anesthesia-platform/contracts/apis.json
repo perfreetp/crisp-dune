@@ -1,0 +1,273 @@
+{
+  "$comment": "围手术期麻醉协同平台 API 契约 —— 唯一事实源。前端 TS 类型由 generate-types.mjs 生成，后端按此实现。统一响应包络 { code, message, data }，code=0 成功，401=未认证，403=无权限，409=状态冲突，422=校验失败。",
+  "version": "1.0.0",
+  "baseUrl": "/api",
+  "enums": {
+    "Role": ["ANESTHESIOLOGIST", "NURSE_OR", "NURSE_PACU"],
+    "Gender": ["M", "F"],
+    "AsaGrade": ["I", "II", "III", "IV", "V", "VI"],
+    "AssessmentStatus": ["DRAFT", "SUBMITTED", "APPROVED", "REJECTED"],
+    "AnesthesiaStatus": ["PLANNED", "INTRAOP", "COMPLETED"],
+    "AldreteLevel": [0, 1, 2],
+    "FollowUpWindow": ["H24", "H48"],
+    "RecordAction": ["START", "FINISH"],
+    "PainScale": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "PonuGrade": ["NONE", "MILD", "MODERATE", "SEVERE"]
+  },
+  "schemas": {
+    "User": {
+      "id": "number",
+      "username": "string",
+      "displayName": "string",
+      "role": "Role"
+    },
+    "LoginRequest": {
+      "username": "string",
+      "password": "string"
+    },
+    "TokenPair": {
+      "accessToken": "string",
+      "refreshToken": "string",
+      "expiresIn": "number"
+    },
+    "LoginResponse": {
+      "tokens": "TokenPair",
+      "user": "User"
+    },
+    "RefreshRequest": {
+      "refreshToken": "string"
+    },
+    "AsaDictItem": {
+      "grade": "AsaGrade",
+      "label": "string",
+      "description": "string",
+      "sortOrder": "number"
+    },
+    "AirwayDictItem": {
+      "code": "string",
+      "label": "string",
+      "category": "string",
+      "riskLevel": "number",
+      "sortOrder": "number"
+    },
+    "DrugCatalogItem": {
+      "id": "number",
+      "name": "string",
+      "spec": "string",
+      "unit": "string",
+      "category": "string",
+      "commonDose": "string",
+      "enabled": "boolean"
+    },
+    "DictBundle": {
+      "asa": "AsaDictItem[]",
+      "airway": "AirwayDictItem[]",
+      "drugs": "DrugCatalogItem[]",
+      "cacheVersion": "string"
+    },
+    "Patient": {
+      "id": "number",
+      "name": "string",
+      "gender": "Gender",
+      "age": "number",
+      "mrn": "string",
+      "ward": "string",
+      "diagnosis": "string",
+      "surgeryName": "string",
+      "scheduledAt": "string|null"
+    },
+    "PreopAssessment": {
+      "id": "number",
+      "patientId": "number",
+      "asaGrade": "AsaGrade|null",
+      "airwayCodes": "string[]",
+      "allergyHistory": "string",
+      "anesthesiaPlan": "string",
+      "status": "AssessmentStatus",
+      "createdBy": "number",
+      "createdByName": "string",
+      "reviewerId": "number|null",
+      "reviewComment": "string",
+      "createdAt": "string",
+      "updatedAt": "string",
+      "patient": "Patient"
+    },
+    "CreateAssessmentRequest": {
+      "patientId": "number",
+      "asaGrade": "AsaGrade",
+      "airwayCodes": "string[]",
+      "allergyHistory": "string",
+      "anesthesiaPlan": "string"
+    },
+    "ReviewAssessmentRequest": {
+      "approved": "boolean",
+      "comment": "string"
+    },
+    "AnesthesiaRecord": {
+      "id": "number",
+      "patientId": "number",
+      "assessmentId": "number|null",
+      "anesthesiaType": "string",
+      "status": "AnesthesiaStatus",
+      "startTime": "string|null",
+      "endTime": "string|null",
+      "createdAt": "string",
+      "patient": "Patient"
+    },
+    "CreateRecordRequest": {
+      "patientId": "number",
+      "assessmentId": "number|null",
+      "anesthesiaType": "string"
+    },
+    "VitalsEvent": {
+      "id": "number",
+      "recordId": "number",
+      "eventTime": "string",
+      "hr": "number|null",
+      "sbp": "number|null",
+      "dbp": "number|null",
+      "spo2": "number|null",
+      "rr": "number|null",
+      "etco2": "number|null",
+      "note": "string"
+    },
+    "MedicationEvent": {
+      "id": "number",
+      "recordId": "number",
+      "eventTime": "string",
+      "drugId": "number",
+      "drugName": "string",
+      "dose": "number",
+      "unit": "string",
+      "route": "string",
+      "note": "string"
+    },
+    "TimelineBundle": {
+      "record": "AnesthesiaRecord",
+      "vitals": "VitalsEvent[]",
+      "medications": "MedicationEvent[]",
+      "serverTime": "string"
+    },
+    "AddVitalsRequest": {
+      "eventTime": "string",
+      "hr": "number|null",
+      "sbp": "number|null",
+      "dbp": "number|null",
+      "spo2": "number|null",
+      "rr": "number|null",
+      "etco2": "number|null",
+      "note": "string?"
+    },
+    "AddMedicationRequest": {
+      "eventTime": "string",
+      "drugId": "number",
+      "dose": "number",
+      "route": "string",
+      "note": "string?"
+    },
+    "RecordStatusRequest": {
+      "action": "RecordAction"
+    },
+    "PacuRecord": {
+      "id": "number",
+      "recordId": "number",
+      "patientId": "number",
+      "activity": "AldreteLevel",
+      "respiration": "AldreteLevel",
+      "circulation": "AldreteLevel",
+      "consciousness": "AldreteLevel",
+      "spo2Score": "AldreteLevel",
+      "totalScore": "number",
+      "conclusion": "string",
+      "dischargedAt": "string|null",
+      "nurseId": "number|null",
+      "nurseName": "string|null",
+      "createdAt": "string",
+      "updatedAt": "string",
+      "patient": "Patient"
+    },
+    "PacuScoreRequest": {
+      "recordId": "number",
+      "activity": "AldreteLevel",
+      "respiration": "AldreteLevel",
+      "circulation": "AldreteLevel",
+      "consciousness": "AldreteLevel",
+      "spo2Score": "AldreteLevel",
+      "conclusion": "string",
+      "discharge": "boolean"
+    },
+    "FollowUp": {
+      "id": "number",
+      "recordId": "number",
+      "patientId": "number",
+      "window": "FollowUpWindow",
+      "painScore": "PainScale",
+      "ponu": "PonuGrade",
+      "note": "string",
+      "nurseId": "number",
+      "nurseName": "string",
+      "createdAt": "string",
+      "patient": "Patient"
+    },
+    "FollowUpRequest": {
+      "recordId": "number",
+      "window": "FollowUpWindow",
+      "painScore": "PainScale",
+      "ponu": "PonuGrade",
+      "note": "string?"
+    },
+    "RequestMetricSnapshot": {
+      "inFlight": "number",
+      "queued": "number",
+      "merged": "number",
+      "cacheHits": "number",
+      "refreshed": "number",
+      "relayed401": "number",
+      "totalRequests": "number",
+      "recentEvents": "RequestEvent[]"
+    },
+    "RequestEvent": {
+      "id": "number",
+      "time": "string",
+      "type": "string",
+      "detail": "string"
+    },
+    "ErrorEnvelope": {
+      "code": "number",
+      "message": "string",
+      "data": "null"
+    }
+  },
+  "endpoints": [
+    { "method": "POST", "path": "/auth/login", "body": "LoginRequest", "response": "LoginResponse", "auth": false, "merge": false, "cache": false },
+    { "method": "POST", "path": "/auth/refresh", "body": "RefreshRequest", "response": "TokenPair", "auth": false, "merge": false, "cache": false },
+    { "method": "POST", "path": "/auth/logout", "body": null, "response": "null", "auth": true, "merge": false, "cache": false },
+    { "method": "GET", "path": "/auth/me", "response": "User", "auth": true, "merge": true, "cache": false },
+
+    { "method": "GET", "path": "/dicts/bundle", "response": "DictBundle", "auth": true, "merge": true, "cache": { "entity": "dicts", "ttl": 86400000 } },
+    { "method": "POST", "path": "/dev/dict-version/bump", "body": null, "response": "{ cacheVersion: string }", "auth": false, "merge": false, "cache": false, "devOnly": true },
+
+    { "method": "GET", "path": "/patients", "query": { "keyword": "string?" }, "response": "Patient[]", "auth": true, "merge": true, "cache": { "entity": "patients", "ttl": 30000 } },
+    { "method": "GET", "path": "/patients/:id", "response": "Patient", "auth": true, "merge": true, "cache": { "entity": "patients", "ttl": 30000 } },
+
+    { "method": "GET", "path": "/assessments", "query": { "status": "AssessmentStatus?" }, "response": "PreopAssessment[]", "auth": true, "merge": true, "cache": false },
+    { "method": "GET", "path": "/assessments/:id", "response": "PreopAssessment", "auth": true, "merge": true, "cache": false },
+    { "method": "POST", "path": "/assessments", "body": "CreateAssessmentRequest", "response": "PreopAssessment", "auth": true, "roles": ["ANESTHESIOLOGIST"], "merge": false, "cache": false, "invalidates": ["patients"] },
+    { "method": "POST", "path": "/assessments/:id/submit", "response": "PreopAssessment", "auth": true, "roles": ["ANESTHESIOLOGIST"], "merge": false, "cache": false },
+    { "method": "POST", "path": "/assessments/:id/review", "body": "ReviewAssessmentRequest", "response": "PreopAssessment", "auth": true, "roles": ["ANESTHESIOLOGIST"], "merge": false, "cache": false },
+
+    { "method": "GET", "path": "/records", "response": "AnesthesiaRecord[]", "auth": true, "merge": true, "cache": false },
+    { "method": "POST", "path": "/records", "body": "CreateRecordRequest", "response": "AnesthesiaRecord", "auth": true, "roles": ["ANESTHESIOLOGIST", "NURSE_OR"], "merge": false, "cache": false, "invalidates": ["patients"] },
+    { "method": "GET", "path": "/records/:id/timeline", "response": "TimelineBundle", "auth": true, "merge": true, "cache": false },
+    { "method": "POST", "path": "/records/:id/vitals", "body": "AddVitalsRequest", "response": "VitalsEvent", "auth": true, "roles": ["ANESTHESIOLOGIST", "NURSE_OR"], "merge": false, "cache": false },
+    { "method": "POST", "path": "/records/:id/medications", "body": "AddMedicationRequest", "response": "MedicationEvent", "auth": true, "roles": ["ANESTHESIOLOGIST", "NURSE_OR"], "merge": false, "cache": false },
+    { "method": "POST", "path": "/records/:id/status", "body": "RecordStatusRequest", "response": "AnesthesiaRecord", "auth": true, "roles": ["ANESTHESIOLOGIST", "NURSE_OR"], "merge": false, "cache": false },
+
+    { "method": "GET", "path": "/pacu", "response": "PacuRecord[]", "auth": true, "merge": true, "cache": false },
+    { "method": "GET", "path": "/pacu/by-record/:recordId", "response": "PacuRecord|null", "auth": true, "merge": true, "cache": false },
+    { "method": "POST", "path": "/pacu/scores", "body": "PacuScoreRequest", "response": "PacuRecord", "auth": true, "roles": ["NURSE_PACU"], "merge": false, "cache": false },
+
+    { "method": "GET", "path": "/follow-ups", "query": { "window": "FollowUpWindow?" }, "response": "FollowUp[]", "auth": true, "merge": true, "cache": false },
+    { "method": "POST", "path": "/follow-ups", "body": "FollowUpRequest", "response": "FollowUp", "auth": true, "roles": ["NURSE_PACU"], "merge": false, "cache": false }
+  ]
+}

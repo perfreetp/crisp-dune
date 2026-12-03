@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+server/.env
+server/data/*.db
+server/data/*.db-*
+.DS_Store
+web/.test-build/
+.vite-dev.log
