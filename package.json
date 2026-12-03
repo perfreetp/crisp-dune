@@ -1,0 +1,27 @@
+{
+  "name": "orchard-yield-collab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "果园地块测产协作台：地块建档 → 地图圈选切分 → 测产单下发 → 农户点位填报拍照 → 主管复核退回",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "server": "node server/index.js",
+    "build": "vite build --config web/vite.config.ts",
+    "start": "node server/index.js",
+    "seed:reset": "node server/reset.js",
+    "smoke": "node scripts/smoke-test.mjs",
+    "cdp": "node scripts/cdp-smoke.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.12",
+    "@tanstack/react-virtual": "^3.14.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}
