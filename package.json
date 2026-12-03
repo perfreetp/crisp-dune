@@ -1,0 +1,22 @@
+{
+  "name": "community-renovation",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "npm start -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "start": "npm run build && npm start -w server",
+    "seed": "node server/src/seed.js",
+    "test:api": "node scripts/smoke.mjs",
+    "test:e2e": "node scripts/e2e-cdp.mjs"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
