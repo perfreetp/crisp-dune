@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星轨对战大厅</title>
+    <script>
+      // 首屏前读取本地主题设置,避免亮暗切换闪白
+      (function () {
+        try {
+          var t = JSON.parse(localStorage.getItem('lobby-theme') || '{}')
+          var mode = t.mode || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+          var brand = t.brand || 'azure'
+          document.documentElement.dataset.theme = mode
+          document.documentElement.dataset.brand = brand
+        } catch (e) {}
+      })()
+    </script>
+    <style>
+      /* 主题变量在首屏 CSS 中先定义一份,保证 JS 加载前背景已正确,不闪白 */
+      :root, :root[data-theme='light'] {
+        --bg: #f4f6fb; --bg-elev: #ffffff; --bg-soft: #eef1f8;
+        --fg: #1c2333; --muted: #6b7488; --border: #e3e7f0;
+        --win: #16a34a; --lose: #dc2626;
+        color-scheme: light;
+      }
+      :root[data-theme='dark'] {
+        --bg: #0d1117; --bg-elev: #161c26; --bg-soft: #1d2532;
+        --fg: #e6eaf2; --muted: #8b94a7; --border: #2a3345;
+        --win: #34d399; --lose: #f87171;
+        color-scheme: dark;
+      }
+      :root[data-brand='azure']   { --brand: #2f6bff; --brand-2: #6ea8ff; --brand-soft: rgba(47,107,255,.14); }
+      :root[data-brand='crimson'] { --brand: #e13a5e; --brand-2: #ff7a95; --brand-soft: rgba(225,58,94,.14); }
+      :root[data-brand='violet']  { --brand: #7c4dff; --brand-2: #a88bff; --brand-soft: rgba(124,77,255,.14); }
+      :root[data-brand='emerald'] { --brand: #0d9e75; --brand-2: #3fd3a5; --brand-soft: rgba(13,158,117,.14); }
+      html, body { margin: 0; background: var(--bg); color: var(--fg); }
+      #root { min-height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
