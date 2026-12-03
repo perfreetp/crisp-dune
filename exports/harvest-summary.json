@@ -1,0 +1,280 @@
+{
+  "base": "http://127.0.0.1:4174/",
+  "steps": {
+    "default_fps": 60,
+    "default_batches": 88,
+    "default_decos": 75,
+    "bug": {
+      "frame": 37,
+      "overlay": true,
+      "bugScenario": true,
+      "orderArm": 5,
+      "orderBody": 4,
+      "armTop": 355,
+      "bodyTop": 318,
+      "ghostSeries": 5,
+      "frame37Marked": true
+    },
+    "fixed": {
+      "orderArm": 4,
+      "orderBody": 5,
+      "armTop": 318,
+      "bodyTop": 355,
+      "fixed": true
+    },
+    "drag": {
+      "realDragOk": true,
+      "afterSyntheticCount": 77
+    }
+  },
+  "checkReport": {
+    "generatedAt": "2026-12-03T19:21:08.482Z",
+    "items": [
+      {
+        "id": "tech-stack",
+        "title": "原生 TypeScript + Web Components + ECharts 渲染",
+        "detail": "ps-app 自定义元素已注册: true；ECharts 主实例: ok；画布 canvas: true；粒子叠加图: true",
+        "pass": true,
+        "auto": true,
+        "metrics": "ECharts 5.6 custom series × 双实例"
+      },
+      {
+        "id": "layout-three-pane",
+        "title": "左色板/块库 · 中画布 · 右图层/顺序 三栏齐备",
+        "detail": "栏宽 左=272 中=992 右=336；色板 36 色；块库 29 块",
+        "pass": true,
+        "auto": true,
+        "metrics": "36 色 / 29 块"
+      },
+      {
+        "id": "spec-marked",
+        "title": "主美标注：像素密度 / 色板范围 / 策划镜头需求已落规格",
+        "detail": "色板 36 色（6 同色系家族+中性）；设计视口 480×270；安全区 20 格；镜头缩放 1–1.5×",
+        "pass": true,
+        "auto": true,
+        "metrics": "36 colors"
+      },
+      {
+        "id": "add-block",
+        "title": "从块库挑像素块放入画布，自动进入图层列表",
+        "detail": "addBlock('tree_oak') → layer=lyr_deco_4828h8；图层行 DOM=true；画布系列已重建",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "reorder",
+        "title": "图层可拖动/按钮调整绘制顺序并即时生效",
+        "detail": "reorderLayer 后 state.order 与 ECharts series.z 同步（渲染器 renderAll 重建）",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "merge-group",
+        "title": "同色系装饰合并成组、减少绘制批次",
+        "detail": "合并 3 层 → 组 grp_moss_g_4c9xui；批次 94 → 92（减少 2）",
+        "pass": true,
+        "auto": true,
+        "metrics": "batches 94→92"
+      },
+      {
+        "id": "merge-color-safe",
+        "title": "合并后颜色不串（逐像素色值审计一致）",
+        "detail": "{\"ok\":true,\"diffs\":[]}",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "merge-visible",
+        "title": "被合并的层在面板上可识别（合并徽章/家族色条/成员缩进）",
+        "detail": "组行存在=true；徽章=true",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "particle-controls",
+        "title": "粒子层可调密度与扩散范围，实时生效",
+        "detail": "density=200 → 运行时粒子 200；spread=123；滑杆=true",
+        "pass": true,
+        "auto": true,
+        "metrics": "density 0–260"
+      },
+      {
+        "id": "limits",
+        "title": "同屏上限 1200 装饰 / 8 粒子层，超限被拦截",
+        "detail": "压测场景实际装饰=1200、粒子层=8；超限 add 返回 null=true",
+        "pass": true,
+        "auto": true,
+        "metrics": "1200/1200 · 8/8"
+      },
+      {
+        "id": "performance",
+        "title": "大量像素装饰 + 粒子同屏帧率流畅（合并前后采样）",
+        "detail": "合并前 FPS=60（批次 1211）；一键合并后 FPS=60（批次 14）；合并组颜色审计全过=true",
+        "pass": true,
+        "auto": true,
+        "metrics": "FPS 60→60"
+      },
+      {
+        "id": "bug-frame37-repro",
+        "title": "第37格左臂跳变可复现：左臂层在身体层之下 + 叠上一格",
+        "detail": "frame=37；overlay=true；状态判定故障=true；ghost 叠图层=true；DOM 左臂在身体下方=true；37格标记=true",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "bug-frame37-fix",
+        "title": "把左臂层拖到身体层上面后顺序正确、故障消除",
+        "detail": "fixArmOrder=true；isArmOrderFixed=true；DOM 左臂行在身体行上方=true",
+        "pass": true,
+        "auto": true,
+        "metrics": null
+      },
+      {
+        "id": "export-bundle",
+        "title": "导出分层、命名规范的角色场景资源 + 拼装说明 + 色板约定",
+        "detail": "文件数=90；scene.json 可解析且 maxDecorations=1200；5 个角色部件 PNG=true；命名规范=true；两份文档=true；ZIP=224658B",
+        "pass": true,
+        "auto": true,
+        "metrics": "90 files / zip 0.2MB"
+      }
+    ],
+    "perf": {
+      "decorations": 1200,
+      "particleLayers": 8,
+      "particles": 960,
+      "batchesBeforeMerge": 1211,
+      "batchesAfterMerge": 14,
+      "fpsBeforeMerge": 60,
+      "fpsAfterMerge": 60,
+      "note": "压测初始（1200 装饰 / 8 粒子层，未合并）；合并 3 个同色系组，节省 1197 个绘制批次"
+    },
+    "allPass": true
+  },
+  "exportFiles": [
+    "exports\\scene.json",
+    "exports\\docs\\色板与图层约定.md",
+    "exports\\docs\\拼装说明.md",
+    "exports\\fx\\pixel_square.png",
+    "exports\\layers\\bg_village_sky_v01.png",
+    "exports\\layers\\bg_village_mountains_v01.png",
+    "exports\\layers\\bg_village_hills_v01.png",
+    "exports\\layers\\bg_village_ground_v01.png",
+    "exports\\layers\\bg_village_path_v01.png",
+    "exports\\layers\\char_xiaoou_head_v01.png",
+    "exports\\layers\\char_xiaoou_body_v01.png",
+    "exports\\layers\\char_xiaoou_leftarm_v01.png",
+    "exports\\layers\\char_xiaoou_rightarm_v01.png",
+    "exports\\layers\\char_xiaoou_legs_v01.png",
+    "exports\\deco\\deco_moon_0001_v01.png",
+    "exports\\deco\\deco_cloud_0002_v01.png",
+    "exports\\deco\\deco_cloud_0003_v01.png",
+    "exports\\deco\\deco_cloud_0004_v01.png",
+    "exports\\deco\\deco_cottage_0005_v01.png",
+    "exports\\deco\\deco_tree_oak_0006_v01.png",
+    "exports\\deco\\deco_tree_oak_0007_v01.png",
+    "exports\\deco\\deco_tree_pine_0008_v01.png",
+    "exports\\deco\\deco_tree_pine_0009_v01.png",
+    "exports\\deco\\deco_tree_pine_0010_v01.png",
+    "exports\\deco\\deco_fence_seg_0011_v01.png",
+    "exports\\deco\\deco_fence_seg_0012_v01.png",
+    "exports\\deco\\deco_fence_seg_0013_v01.png",
+    "exports\\deco\\deco_fence_seg_0014_v01.png",
+    "exports\\deco\\deco_fence_seg_0015_v01.png",
+    "exports\\deco\\deco_fence_seg_0016_v01.png",
+    "exports\\deco\\deco_fence_seg_0017_v01.png",
+    "exports\\deco\\deco_fence_seg_0018_v01.png",
+    "exports\\deco\\deco_signpost_0019_v01.png",
+    "exports\\deco\\deco_lantern_post_0020_v01.png",
+    "exports\\deco\\deco_lantern_post_0021_v01.png",
+    "exports\\deco\\deco_campfire_0022_v01.png",
+    "exports\\deco\\deco_crate_0023_v01.png",
+    "exports\\deco\\deco_barrel_0024_v01.png",
+    "exports\\deco\\deco_crate_0025_v01.png",
+    "exports\\deco\\deco_water_pool_0026_v01.png",
+    "exports\\deco\\deco_lily_0027_v01.png",
+    "exports\\deco\\deco_rock_0028_v01.png",
+    "exports\\deco\\deco_rock_0029_v01.png",
+    "exports\\deco\\deco_rock_0030_v01.png",
+    "exports\\deco\\deco_bush_0031_v01.png",
+    "exports\\deco\\deco_bush_0032_v01.png",
+    "exports\\deco\\deco_bush_0033_v01.png",
+    "exports\\deco\\deco_reed_0034_v01.png",
+    "exports\\deco\\deco_reed_0035_v01.png",
+    "exports\\deco\\deco_crystal_0036_v01.png",
+    "exports\\deco\\deco_mushroom_0037_v01.png",
+    "exports\\deco\\deco_mushroom_0038_v01.png",
+    "exports\\deco\\deco_flower_pink_0039_v01.png",
+    "exports\\deco\\deco_flower_yellow_0040_v01.png",
+    "exports\\deco\\deco_flower_pink_0041_v01.png",
+    "exports\\deco\\deco_flower_yellow_0042_v01.png",
+    "exports\\deco\\deco_grass_tuft_0043_v01.png",
+    "exports\\deco\\deco_grass_tuft_0044_v01.png",
+    "exports\\deco\\deco_grass_tuft_0045_v01.png",
+    "exports\\deco\\deco_grass_tuft_0046_v01.png",
+    "exports\\deco\\deco_grass_tuft_0047_v01.png",
+    "exports\\deco\\deco_fern_0048_v01.png",
+    "exports\\deco\\deco_fern_0049_v01.png",
+    "exports\\deco\\deco_pebble_0050_v01.png",
+    "exports\\deco\\deco_pebble_0051_v01.png",
+    "exports\\deco\\deco_flower_yellow_0052_v01.png",
+    "exports\\deco\\deco_pebble_0053_v01.png",
+    "exports\\deco\\deco_grass_tuft_0054_v01.png",
+    "exports\\deco\\deco_pebble_0055_v01.png",
+    "exports\\deco\\deco_grass_tuft_0056_v01.png",
+    "exports\\deco\\deco_fern_0057_v01.png",
+    "exports\\deco\\deco_pebble_0058_v01.png",
+    "exports\\deco\\deco_mushroom_0059_v01.png",
+    "exports\\deco\\deco_fern_0060_v01.png",
+    "exports\\deco\\deco_fern_0061_v01.png",
+    "exports\\deco\\deco_fern_0062_v01.png",
+    "exports\\deco\\deco_mushroom_0063_v01.png",
+    "exports\\deco\\deco_grass_tuft_0064_v01.png",
+    "exports\\deco\\deco_fern_0065_v01.png",
+    "exports\\deco\\deco_flower_pink_0066_v01.png",
+    "exports\\deco\\deco_flower_pink_0067_v01.png",
+    "exports\\deco\\deco_flower_yellow_0068_v01.png",
+    "exports\\deco\\deco_mushroom_0069_v01.png",
+    "exports\\deco\\deco_flower_pink_0070_v01.png",
+    "exports\\deco\\deco_grass_tuft_0071_v01.png",
+    "exports\\deco\\deco_mushroom_0072_v01.png",
+    "exports\\deco\\deco_mushroom_0073_v01.png",
+    "exports\\deco\\deco_pebble_0074_v01.png",
+    "exports\\deco\\deco_mushroom_0075_v01.png",
+    "exports\\README_交付清单.txt"
+  ],
+  "zip": {
+    "name": "pixel-scene-46911-资源包.zip",
+    "size": 224657
+  },
+  "stressPerf": {
+    "decorations": 1200,
+    "particleLayers": 8,
+    "particles": 960,
+    "batchesBeforeMerge": 1211,
+    "batchesAfterMerge": 14,
+    "fpsBeforeMerge": 57,
+    "fpsAfterMerge": 60,
+    "note": "压测初始（1200 装饰 / 8 粒子层，未合并）；合并 3 个同色系组，节省 1197 个绘制批次"
+  },
+  "stressMaxDensityFpsSamples": [
+    42,
+    39,
+    43,
+    43,
+    42,
+    41
+  ],
+  "stressCounts": {
+    "decos": 1200,
+    "fxLayers": 8,
+    "particles": 2080,
+    "batches": 14
+  },
+  "consoleErrors": [],
+  "pageErrors": []
+}

@@ -1,0 +1,3242 @@
+{
+  "meta": {
+    "project": "阿偶的小院 · 暮色拼搭",
+    "tool": "Pixel Scene Studio",
+    "version": "1.0.0",
+    "exportedAt": "2026-12-03T19:21:10.083Z",
+    "designWidth": 480,
+    "designHeight": 270,
+    "unit": "cell(1 art pixel)",
+    "exportScale": 4,
+    "engineResolution": {
+      "w": 960,
+      "h": 540
+    },
+    "pixelFilter": "Point/Nearest",
+    "maxDecorations": 1200,
+    "maxParticleLayers": 8,
+    "bugFrame": 37
+  },
+  "palette": [
+    {
+      "hex": "#274d33",
+      "name": "苔绿·深",
+      "family": "moss",
+      "usage": "12% 树冠暗部/轮廓内"
+    },
+    {
+      "hex": "#2f6b3f",
+      "name": "苔绿",
+      "family": "moss",
+      "usage": "18% 树冠/草主色"
+    },
+    {
+      "hex": "#3f8f4f",
+      "name": "草绿",
+      "family": "moss",
+      "usage": "16% 草地/中叶"
+    },
+    {
+      "hex": "#57b35e",
+      "name": "嫩芽绿",
+      "family": "moss",
+      "usage": "8% 草尖/亮叶"
+    },
+    {
+      "hex": "#a7e08a",
+      "name": "荧光草",
+      "family": "moss",
+      "usage": "3% 高光/萤火映衬"
+    },
+    {
+      "hex": "#4a3220",
+      "name": "褐·深",
+      "family": "earth",
+      "usage": "8% 树干暗/土壤"
+    },
+    {
+      "hex": "#6b4a2f",
+      "name": "木褐",
+      "family": "earth",
+      "usage": "10% 树干/栅栏"
+    },
+    {
+      "hex": "#8a5f3c",
+      "name": "土褐",
+      "family": "earth",
+      "usage": "9% 泥路/木箱"
+    },
+    {
+      "hex": "#a97c50",
+      "name": "砂岩",
+      "family": "earth",
+      "usage": "6% 石头亮面"
+    },
+    {
+      "hex": "#d9b98a",
+      "name": "浅土",
+      "family": "earth",
+      "usage": "4% 路径高光"
+    },
+    {
+      "hex": "#24506e",
+      "name": "水深",
+      "family": "water",
+      "usage": "3% 夜水面"
+    },
+    {
+      "hex": "#2b6a8f",
+      "name": "水蓝",
+      "family": "water",
+      "usage": "4% 溪流"
+    },
+    {
+      "hex": "#4fa8d8",
+      "name": "溪光",
+      "family": "water",
+      "usage": "2% 水面反光"
+    },
+    {
+      "hex": "#a8e4f0",
+      "name": "水沫",
+      "family": "water",
+      "usage": "1% 浪花"
+    },
+    {
+      "hex": "#1d1a3a",
+      "name": "夜紫·底",
+      "family": "night",
+      "usage": "10% 天空顶部"
+    },
+    {
+      "hex": "#2e2a5e",
+      "name": "暮紫",
+      "family": "night",
+      "usage": "12% 天空中部"
+    },
+    {
+      "hex": "#4a4488",
+      "name": "霞紫",
+      "family": "night",
+      "usage": "8% 天空下部/远山"
+    },
+    {
+      "hex": "#6f66b8",
+      "name": "山紫",
+      "family": "night",
+      "usage": "5% 远山受光"
+    },
+    {
+      "hex": "#b9a8e8",
+      "name": "紫霭",
+      "family": "night",
+      "usage": "2% 雾/云边"
+    },
+    {
+      "hex": "#e08a1e",
+      "name": "灯火橙",
+      "family": "glow",
+      "usage": "3% 灯笼/窗火"
+    },
+    {
+      "hex": "#f2b134",
+      "name": "暖黄",
+      "family": "glow",
+      "usage": "4% 灯光主色"
+    },
+    {
+      "hex": "#ffd166",
+      "name": "蜜黄",
+      "family": "glow",
+      "usage": "3% 火光亮面"
+    },
+    {
+      "hex": "#fff3c4",
+      "name": "焰心",
+      "family": "glow",
+      "usage": "1% 火焰/萤火核心"
+    },
+    {
+      "hex": "#f2c9a0",
+      "name": "肤色",
+      "family": "skin",
+      "usage": "4% 阿偶脸/手"
+    },
+    {
+      "hex": "#d99e6e",
+      "name": "肤影",
+      "family": "skin",
+      "usage": "2% 皮肤暗部"
+    },
+    {
+      "hex": "#b5774a",
+      "name": "肤深",
+      "family": "skin",
+      "usage": "1% 轮廓阴影"
+    },
+    {
+      "hex": "#c8443a",
+      "name": "阿偶红",
+      "family": "skin",
+      "usage": "6% 上衣/围巾主色（角色识别色）"
+    },
+    {
+      "hex": "#8f2f28",
+      "name": "红衣暗",
+      "family": "skin",
+      "usage": "2% 衣服暗部"
+    },
+    {
+      "hex": "#17182b",
+      "name": "轮廓黑蓝",
+      "family": "neutral",
+      "usage": "统一 1px 轮廓"
+    },
+    {
+      "hex": "#2d2f45",
+      "name": "暗部蓝灰",
+      "family": "neutral",
+      "usage": "头发/靴子"
+    },
+    {
+      "hex": "#5b5e7a",
+      "name": "中灰",
+      "family": "neutral",
+      "usage": "灰模/石"
+    },
+    {
+      "hex": "#9aa0b8",
+      "name": "浅灰",
+      "family": "neutral",
+      "usage": "金属/刀"
+    },
+    {
+      "hex": "#f4f0e6",
+      "name": "纸白",
+      "family": "neutral",
+      "usage": "眼白/云"
+    },
+    {
+      "hex": "#e879a8",
+      "name": "花粉",
+      "family": "neutral",
+      "usage": "2% 花/花瓣强调"
+    },
+    {
+      "hex": "#f2e04a",
+      "name": "花黄",
+      "family": "neutral",
+      "usage": "1% 花心强调"
+    },
+    {
+      "hex": "#7fd8c4",
+      "name": "青碧",
+      "family": "neutral",
+      "usage": "1% 特效强调"
+    }
+  ],
+  "families": {
+    "moss": {
+      "label": "苔绿系",
+      "color": "#3f8f4f",
+      "desc": "植被/草/树 —— 合并为植被批次",
+      "batchName": "batch_moss_vegetation"
+    },
+    "earth": {
+      "label": "土褐系",
+      "color": "#8a5f3c",
+      "desc": "木/石/土/栅栏 —— 合并为土木批次",
+      "batchName": "batch_earth_woodstone"
+    },
+    "water": {
+      "label": "水蓝系",
+      "color": "#2b6a8f",
+      "desc": "水面/溪流 —— 合并为水体批次",
+      "batchName": "batch_water"
+    },
+    "night": {
+      "label": "夜幕紫系",
+      "color": "#4a4488",
+      "desc": "远景/夜空 —— 合并为远景批次",
+      "batchName": "batch_night_far"
+    },
+    "glow": {
+      "label": "暖光黄系",
+      "color": "#f2b134",
+      "desc": "灯火/光效装饰 —— 合并为暖光批次",
+      "batchName": "batch_glow_light"
+    },
+    "skin": {
+      "label": "角色系",
+      "color": "#c8443a",
+      "desc": "阿偶部件（不参与装饰合并，保持层级独立）",
+      "batchName": "char_xiaoou"
+    },
+    "neutral": {
+      "label": "中性/强调",
+      "color": "#9aa0b8",
+      "desc": "轮廓/花/金属等 —— 按主色就近归入家族",
+      "batchName": "batch_neutral"
+    }
+  },
+  "camera": {
+    "title": "策划镜头需求 · 阿偶小院",
+    "viewW": 960,
+    "viewH": 540,
+    "designW": 480,
+    "designH": 270,
+    "safeMargin": 20,
+    "follow": "横版跟随主角阿偶（锚点 x=240 为构图中心），水平跟随，垂直固定；镜头不旋转",
+    "zoomRange": [
+      1,
+      1.5
+    ],
+    "notes": [
+      "16:9 横版，设计视口 480×270 像素格，安全区四边各留 20 格（UI/字幕不压场景）",
+      "灰模构图：地平线 y≈158；角色站位 x=232~248，脚底 y=236，占画面高度约 9%（24/270）",
+      "三层纵深：远景山/天 y 40~150；中景树/屋/栅栏 y 120~210；近景花草/路径 y 200~270",
+      "镜头需求：开场固定全景 3s 后缓推到 1.25×；战斗/交互时允许 1.0~1.5× 缩放，锚点始终锁角色脚底",
+      "粒子层（萤火/余烬）置于近景层之上、UI 之下；数量与扩散范围按关卡氛围档调节"
+    ]
+  },
+  "frameAnimation": {
+    "frames": 40,
+    "fps": 12,
+    "bugFrame": 37,
+    "poseTable": {
+      "1": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "2": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "3": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 2,
+          "dy": -1
+        }
+      },
+      "4": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "5": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "6": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "7": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -2,
+          "dy": -1
+        }
+      },
+      "8": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "9": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "10": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "11": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 2,
+          "dy": -1
+        }
+      },
+      "12": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "13": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "14": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "15": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -2,
+          "dy": -1
+        }
+      },
+      "16": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "17": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "18": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "19": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 2,
+          "dy": -1
+        }
+      },
+      "20": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "21": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "22": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "23": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -2,
+          "dy": -1
+        }
+      },
+      "24": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "25": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "26": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "27": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 2,
+          "dy": -1
+        }
+      },
+      "28": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "29": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "30": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "31": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -2,
+          "dy": -1
+        }
+      },
+      "32": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "33": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "34": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "35": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 2,
+          "dy": -1
+        }
+      },
+      "36": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": 1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 1,
+          "dy": -1
+        }
+      },
+      "37": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_legs": {
+          "dx": 0,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": -3,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "38": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      },
+      "39": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -2,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 2,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -2,
+          "dy": -1
+        }
+      },
+      "40": {
+        "ch_xiaoou_head": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_body": {
+          "dx": 0,
+          "dy": -1
+        },
+        "ch_xiaoou_legs": {
+          "dx": -1,
+          "dy": 0
+        },
+        "ch_xiaoou_left_arm": {
+          "dx": 1,
+          "dy": -1
+        },
+        "ch_xiaoou_right_arm": {
+          "dx": -1,
+          "dy": -1
+        }
+      }
+    }
+  },
+  "layerOrderConvention": "layers[].order 升序 = 面板自上而下 = 从前到后；渲染时逆序",
+  "armOrderRule": "char_xiaoou_left_arm 必须排在 char_xiaoou_body 之前（order 更小 / 面板更靠上）",
+  "layers": [
+    {
+      "order": 0,
+      "id": "fx_fireflies_1",
+      "name": "萤火粒子层",
+      "kind": "particle",
+      "visible": true,
+      "opacity": 1,
+      "preset": "firefly",
+      "density": 72,
+      "spread": 78,
+      "speed": 1,
+      "colors": [
+        "#a7e08a",
+        "#ffd166",
+        "#fff3c4"
+      ],
+      "shape": "spark",
+      "cx": 240,
+      "cy": 206
+    },
+    {
+      "order": 1,
+      "id": "fx_embers_camp",
+      "name": "余烬粒子层",
+      "kind": "particle",
+      "visible": true,
+      "opacity": 1,
+      "preset": "ember",
+      "density": 42,
+      "spread": 42,
+      "speed": 1,
+      "colors": [
+        "#e08a1e",
+        "#f2b134",
+        "#ffd166"
+      ],
+      "shape": "square",
+      "cx": 173,
+      "cy": 226
+    },
+    {
+      "order": 2,
+      "id": "char_xiaoou_head",
+      "name": "阿偶·头",
+      "kind": "character",
+      "visible": true,
+      "opacity": 1,
+      "spriteId": "ch_xiaoou_head",
+      "exportFile": "layers/char_xiaoou_head_v01.png",
+      "anchorX": 240,
+      "anchorY": 238,
+      "offsetX": 234,
+      "offsetY": 213
+    },
+    {
+      "order": 3,
+      "id": "char_xiaoou_left_arm",
+      "name": "阿偶·左臂",
+      "kind": "character",
+      "visible": true,
+      "opacity": 1,
+      "spriteId": "ch_xiaoou_left_arm",
+      "exportFile": "layers/char_xiaoou_leftarm_v01.png",
+      "anchorX": 240,
+      "anchorY": 238,
+      "offsetX": 246,
+      "offsetY": 224
+    },
+    {
+      "order": 4,
+      "id": "char_xiaoou_right_arm",
+      "name": "阿偶·右臂",
+      "kind": "character",
+      "visible": true,
+      "opacity": 1,
+      "spriteId": "ch_xiaoou_right_arm",
+      "exportFile": "layers/char_xiaoou_rightarm_v01.png",
+      "anchorX": 240,
+      "anchorY": 238,
+      "offsetX": 231,
+      "offsetY": 224
+    },
+    {
+      "order": 5,
+      "id": "char_xiaoou_body",
+      "name": "阿偶·身体",
+      "kind": "character",
+      "visible": true,
+      "opacity": 1,
+      "spriteId": "ch_xiaoou_body",
+      "exportFile": "layers/char_xiaoou_body_v01.png",
+      "anchorX": 240,
+      "anchorY": 238,
+      "offsetX": 234,
+      "offsetY": 223
+    },
+    {
+      "order": 6,
+      "id": "char_xiaoou_legs",
+      "name": "阿偶·腿靴",
+      "kind": "character",
+      "visible": true,
+      "opacity": 1,
+      "spriteId": "ch_xiaoou_legs",
+      "exportFile": "layers/char_xiaoou_legs_v01.png",
+      "anchorX": 240,
+      "anchorY": 238,
+      "offsetX": 236,
+      "offsetY": 231
+    },
+    {
+      "order": 7,
+      "id": "fx_petals_1",
+      "name": "花瓣粒子层",
+      "kind": "particle",
+      "visible": true,
+      "opacity": 1,
+      "preset": "petal",
+      "density": 38,
+      "spread": 210,
+      "speed": 0.9,
+      "colors": [
+        "#e879a8",
+        "#f4b8d4",
+        "#7fd8c4"
+      ],
+      "shape": "square",
+      "cx": 240,
+      "cy": 130
+    },
+    {
+      "order": 8,
+      "id": "lyr_deco_14ke8nf",
+      "name": "木箱·25 #25",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14ke8nf",
+      "exportFile": "deco/deco_crate_0025_v01.png",
+      "x": 70,
+      "y": 218,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 9,
+      "id": "lyr_deco_14l4c31",
+      "name": "水洼·26 #26",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14l4c31",
+      "exportFile": "deco/deco_water_pool_0026_v01.png",
+      "x": 322,
+      "y": 236,
+      "scale": 1,
+      "family": "water"
+    },
+    {
+      "order": 10,
+      "id": "lyr_deco_14mia9h",
+      "name": "睡莲·27 #27",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14mia9h",
+      "exportFile": "deco/deco_lily_0027_v01.png",
+      "x": 330,
+      "y": 234,
+      "scale": 1,
+      "family": "water"
+    },
+    {
+      "order": 11,
+      "id": "lyr_deco_14nbvbp",
+      "name": "岩石·28 #28",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14nbvbp",
+      "exportFile": "deco/deco_rock_0028_v01.png",
+      "x": 52,
+      "y": 236,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 12,
+      "id": "lyr_deco_14o6hqg",
+      "name": "岩石·29 #29",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14o6hqg",
+      "exportFile": "deco/deco_rock_0029_v01.png",
+      "x": 404,
+      "y": 238,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 13,
+      "id": "lyr_deco_14p4su5",
+      "name": "岩石·30 #30",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14p4su5",
+      "exportFile": "deco/deco_rock_0030_v01.png",
+      "x": 300,
+      "y": 244,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 14,
+      "id": "lyr_deco_14qnw1",
+      "name": "灌木·31 #31",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14qnw1",
+      "exportFile": "deco/deco_bush_0031_v01.png",
+      "x": 132,
+      "y": 238,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 15,
+      "id": "lyr_deco_14r4yav",
+      "name": "灌木·32 #32",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14r4yav",
+      "exportFile": "deco/deco_bush_0032_v01.png",
+      "x": 356,
+      "y": 244,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 16,
+      "id": "lyr_deco_14s1i7g",
+      "name": "灌木·33 #33",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14s1i7g",
+      "exportFile": "deco/deco_bush_0033_v01.png",
+      "x": 186,
+      "y": 250,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 17,
+      "id": "lyr_deco_14t9ge9",
+      "name": "芦苇·34 #34",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14t9ge9",
+      "exportFile": "deco/deco_reed_0034_v01.png",
+      "x": 312,
+      "y": 232,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 18,
+      "id": "lyr_deco_14u7mgr",
+      "name": "芦苇·35 #35",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14u7mgr",
+      "exportFile": "deco/deco_reed_0035_v01.png",
+      "x": 352,
+      "y": 236,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 19,
+      "id": "lyr_deco_14v7097",
+      "name": "青碧水晶·36 #36",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14v7097",
+      "exportFile": "deco/deco_crystal_0036_v01.png",
+      "x": 420,
+      "y": 250,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 20,
+      "id": "lyr_deco_14w8gd8",
+      "name": "蘑菇·37 #37",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14w8gd8",
+      "exportFile": "deco/deco_mushroom_0037_v01.png",
+      "x": 150,
+      "y": 246,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 21,
+      "id": "lyr_deco_14xeijl",
+      "name": "蘑菇·38 #38",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14xeijl",
+      "exportFile": "deco/deco_mushroom_0038_v01.png",
+      "x": 388,
+      "y": 252,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 22,
+      "id": "lyr_deco_14yj36w",
+      "name": "粉花·39 #39",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14yj36w",
+      "exportFile": "deco/deco_flower_pink_0039_v01.png",
+      "x": 120,
+      "y": 252,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 23,
+      "id": "lyr_deco_14z47h5",
+      "name": "黄花·40 #40",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14z47h5",
+      "exportFile": "deco/deco_flower_yellow_0040_v01.png",
+      "x": 140,
+      "y": 258,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 24,
+      "id": "lyr_deco_150hj36",
+      "name": "粉花·41 #41",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_150hj36",
+      "exportFile": "deco/deco_flower_pink_0041_v01.png",
+      "x": 300,
+      "y": 258,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 25,
+      "id": "lyr_deco_151cuah",
+      "name": "黄花·42 #42",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_151cuah",
+      "exportFile": "deco/deco_flower_yellow_0042_v01.png",
+      "x": 320,
+      "y": 262,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 26,
+      "id": "lyr_deco_152cz8b",
+      "name": "草簇·43 #43",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_152cz8b",
+      "exportFile": "deco/deco_grass_tuft_0043_v01.png",
+      "x": 80,
+      "y": 258,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 27,
+      "id": "lyr_deco_1536s44",
+      "name": "草簇·44 #44",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_1536s44",
+      "exportFile": "deco/deco_grass_tuft_0044_v01.png",
+      "x": 100,
+      "y": 262,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 28,
+      "id": "lyr_deco_154gwt0",
+      "name": "草簇·45 #45",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_154gwt0",
+      "exportFile": "deco/deco_grass_tuft_0045_v01.png",
+      "x": 200,
+      "y": 262,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 29,
+      "id": "lyr_deco_155gsdo",
+      "name": "草簇·46 #46",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_155gsdo",
+      "exportFile": "deco/deco_grass_tuft_0046_v01.png",
+      "x": 268,
+      "y": 260,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 30,
+      "id": "lyr_deco_156fd3u",
+      "name": "草簇·47 #47",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_156fd3u",
+      "exportFile": "deco/deco_grass_tuft_0047_v01.png",
+      "x": 440,
+      "y": 258,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 31,
+      "id": "lyr_deco_15760jo",
+      "name": "蕨叶·48 #48",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15760jo",
+      "exportFile": "deco/deco_fern_0048_v01.png",
+      "x": 60,
+      "y": 252,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 32,
+      "id": "lyr_deco_158f1ew",
+      "name": "蕨叶·49 #49",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_158f1ew",
+      "exportFile": "deco/deco_fern_0049_v01.png",
+      "x": 430,
+      "y": 246,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 33,
+      "id": "lyr_deco_159isnb",
+      "name": "碎石·50 #50",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_159isnb",
+      "exportFile": "deco/deco_pebble_0050_v01.png",
+      "x": 220,
+      "y": 262,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 34,
+      "id": "lyr_deco_15afhzo",
+      "name": "碎石·51 #51",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15afhzo",
+      "exportFile": "deco/deco_pebble_0051_v01.png",
+      "x": 260,
+      "y": 264,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 35,
+      "id": "lyr_deco_15b9c0s",
+      "name": "黄花·52 #52",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15b9c0s",
+      "exportFile": "deco/deco_flower_yellow_0052_v01.png",
+      "x": 147,
+      "y": 254,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 36,
+      "id": "lyr_deco_15c36yn",
+      "name": "碎石·53 #53",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15c36yn",
+      "exportFile": "deco/deco_pebble_0053_v01.png",
+      "x": 346,
+      "y": 253,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 37,
+      "id": "lyr_deco_15djcen",
+      "name": "草簇·54 #54",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15djcen",
+      "exportFile": "deco/deco_grass_tuft_0054_v01.png",
+      "x": 59,
+      "y": 256,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 38,
+      "id": "lyr_deco_15eesnm",
+      "name": "碎石·55 #55",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15eesnm",
+      "exportFile": "deco/deco_pebble_0055_v01.png",
+      "x": 176,
+      "y": 261,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 39,
+      "id": "lyr_deco_15fgvj5",
+      "name": "草簇·56 #56",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15fgvj5",
+      "exportFile": "deco/deco_grass_tuft_0056_v01.png",
+      "x": 466,
+      "y": 246,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 40,
+      "id": "lyr_deco_15gjiv0",
+      "name": "蕨叶·57 #57",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15gjiv0",
+      "exportFile": "deco/deco_fern_0057_v01.png",
+      "x": 121,
+      "y": 251,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 41,
+      "id": "lyr_deco_15hbzc5",
+      "name": "碎石·58 #58",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15hbzc5",
+      "exportFile": "deco/deco_pebble_0058_v01.png",
+      "x": 343,
+      "y": 252,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 42,
+      "id": "lyr_deco_15iizfy",
+      "name": "蘑菇·59 #59",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15iizfy",
+      "exportFile": "deco/deco_mushroom_0059_v01.png",
+      "x": 383,
+      "y": 241,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 43,
+      "id": "lyr_deco_15jhoq4",
+      "name": "蕨叶·60 #60",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15jhoq4",
+      "exportFile": "deco/deco_fern_0060_v01.png",
+      "x": 160,
+      "y": 251,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 44,
+      "id": "lyr_deco_15kgaeo",
+      "name": "蕨叶·61 #61",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15kgaeo",
+      "exportFile": "deco/deco_fern_0061_v01.png",
+      "x": 180,
+      "y": 249,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 45,
+      "id": "lyr_deco_15lhqod",
+      "name": "蕨叶·62 #62",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15lhqod",
+      "exportFile": "deco/deco_fern_0062_v01.png",
+      "x": 409,
+      "y": 248,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 46,
+      "id": "lyr_deco_15m6k1n",
+      "name": "蘑菇·63 #63",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15m6k1n",
+      "exportFile": "deco/deco_mushroom_0063_v01.png",
+      "x": 33,
+      "y": 257,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 47,
+      "id": "lyr_deco_15nim83",
+      "name": "草簇·64 #64",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15nim83",
+      "exportFile": "deco/deco_grass_tuft_0064_v01.png",
+      "x": 422,
+      "y": 246,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 48,
+      "id": "lyr_deco_15oboni",
+      "name": "蕨叶·65 #65",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15oboni",
+      "exportFile": "deco/deco_fern_0065_v01.png",
+      "x": 275,
+      "y": 261,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 49,
+      "id": "lyr_deco_15p7rqt",
+      "name": "粉花·66 #66",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15p7rqt",
+      "exportFile": "deco/deco_flower_pink_0066_v01.png",
+      "x": 406,
+      "y": 253,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 50,
+      "id": "lyr_deco_15qkqs2",
+      "name": "粉花·67 #67",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15qkqs2",
+      "exportFile": "deco/deco_flower_pink_0067_v01.png",
+      "x": 198,
+      "y": 257,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 51,
+      "id": "lyr_deco_15r2vtr",
+      "name": "黄花·68 #68",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15r2vtr",
+      "exportFile": "deco/deco_flower_yellow_0068_v01.png",
+      "x": 300,
+      "y": 258,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 52,
+      "id": "lyr_deco_15sd990",
+      "name": "蘑菇·69 #69",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15sd990",
+      "exportFile": "deco/deco_mushroom_0069_v01.png",
+      "x": 147,
+      "y": 248,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 53,
+      "id": "lyr_deco_15texvl",
+      "name": "粉花·70 #70",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15texvl",
+      "exportFile": "deco/deco_flower_pink_0070_v01.png",
+      "x": 144,
+      "y": 248,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 54,
+      "id": "lyr_deco_15u3m31",
+      "name": "草簇·71 #71",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15u3m31",
+      "exportFile": "deco/deco_grass_tuft_0071_v01.png",
+      "x": 310,
+      "y": 247,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 55,
+      "id": "lyr_deco_15vd0vw",
+      "name": "蘑菇·72 #72",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15vd0vw",
+      "exportFile": "deco/deco_mushroom_0072_v01.png",
+      "x": 447,
+      "y": 255,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 56,
+      "id": "lyr_deco_15w1qmg",
+      "name": "蘑菇·73 #73",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15w1qmg",
+      "exportFile": "deco/deco_mushroom_0073_v01.png",
+      "x": 213,
+      "y": 239,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 57,
+      "id": "lyr_deco_15xgghp",
+      "name": "碎石·74 #74",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15xgghp",
+      "exportFile": "deco/deco_pebble_0074_v01.png",
+      "x": 387,
+      "y": 247,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 58,
+      "id": "lyr_deco_15y4b8c",
+      "name": "蘑菇·75 #75",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_15y4b8c",
+      "exportFile": "deco/deco_mushroom_0075_v01.png",
+      "x": 63,
+      "y": 263,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 59,
+      "id": "lyr_deco_14092xh",
+      "name": "村口小屋·05 #05",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14092xh",
+      "exportFile": "deco/deco_cottage_0005_v01.png",
+      "x": 44,
+      "y": 170,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 60,
+      "id": "lyr_deco_14173qw",
+      "name": "橡树·06 #06",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14173qw",
+      "exportFile": "deco/deco_tree_oak_0006_v01.png",
+      "x": 18,
+      "y": 166,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 61,
+      "id": "lyr_deco_1428b7a",
+      "name": "橡树·07 #07",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_1428b7a",
+      "exportFile": "deco/deco_tree_oak_0007_v01.png",
+      "x": 424,
+      "y": 162,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 62,
+      "id": "lyr_deco_143rl6",
+      "name": "松树·08 #08",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_143rl6",
+      "exportFile": "deco/deco_tree_pine_0008_v01.png",
+      "x": 140,
+      "y": 170,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 63,
+      "id": "lyr_deco_1446gqq",
+      "name": "松树·09 #09",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_1446gqq",
+      "exportFile": "deco/deco_tree_pine_0009_v01.png",
+      "x": 330,
+      "y": 168,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 64,
+      "id": "lyr_deco_1456ehx",
+      "name": "松树·10 #10",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_1456ehx",
+      "exportFile": "deco/deco_tree_pine_0010_v01.png",
+      "x": 384,
+      "y": 176,
+      "scale": 1,
+      "family": "moss"
+    },
+    {
+      "order": 65,
+      "id": "lyr_deco_146jr4t",
+      "name": "栅栏段·11 #11",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_146jr4t",
+      "exportFile": "deco/deco_fence_seg_0011_v01.png",
+      "x": 96,
+      "y": 202,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 66,
+      "id": "lyr_deco_147high",
+      "name": "栅栏段·12 #12",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_147high",
+      "exportFile": "deco/deco_fence_seg_0012_v01.png",
+      "x": 107,
+      "y": 202,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 67,
+      "id": "lyr_deco_1482da2",
+      "name": "栅栏段·13 #13",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_1482da2",
+      "exportFile": "deco/deco_fence_seg_0013_v01.png",
+      "x": 118,
+      "y": 202,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 68,
+      "id": "lyr_deco_149i2wk",
+      "name": "栅栏段·14 #14",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_149i2wk",
+      "exportFile": "deco/deco_fence_seg_0014_v01.png",
+      "x": 129,
+      "y": 202,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 69,
+      "id": "lyr_deco_14aexpi",
+      "name": "栅栏段·15 #15",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14aexpi",
+      "exportFile": "deco/deco_fence_seg_0015_v01.png",
+      "x": 344,
+      "y": 204,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 70,
+      "id": "lyr_deco_14b10yb",
+      "name": "栅栏段·16 #16",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14b10yb",
+      "exportFile": "deco/deco_fence_seg_0016_v01.png",
+      "x": 355,
+      "y": 204,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 71,
+      "id": "lyr_deco_14c7mq5",
+      "name": "栅栏段·17 #17",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14c7mq5",
+      "exportFile": "deco/deco_fence_seg_0017_v01.png",
+      "x": 366,
+      "y": 204,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 72,
+      "id": "lyr_deco_14dbqvq",
+      "name": "栅栏段·18 #18",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14dbqvq",
+      "exportFile": "deco/deco_fence_seg_0018_v01.png",
+      "x": 377,
+      "y": 204,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 73,
+      "id": "lyr_deco_14eeuql",
+      "name": "路牌·19 #19",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14eeuql",
+      "exportFile": "deco/deco_signpost_0019_v01.png",
+      "x": 292,
+      "y": 210,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 74,
+      "id": "lyr_deco_14fhjxw",
+      "name": "灯笼柱·20 #20",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14fhjxw",
+      "exportFile": "deco/deco_lantern_post_0020_v01.png",
+      "x": 202,
+      "y": 204,
+      "scale": 1,
+      "family": "glow"
+    },
+    {
+      "order": 75,
+      "id": "lyr_deco_14g9loo",
+      "name": "灯笼柱·21 #21",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14g9loo",
+      "exportFile": "deco/deco_lantern_post_0021_v01.png",
+      "x": 276,
+      "y": 204,
+      "scale": 1,
+      "family": "glow"
+    },
+    {
+      "order": 76,
+      "id": "lyr_deco_14h9rob",
+      "name": "篝火·22 #22",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14h9rob",
+      "exportFile": "deco/deco_campfire_0022_v01.png",
+      "x": 168,
+      "y": 220,
+      "scale": 1,
+      "family": "glow"
+    },
+    {
+      "order": 77,
+      "id": "lyr_deco_14idi7p",
+      "name": "木箱·23 #23",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14idi7p",
+      "exportFile": "deco/deco_crate_0023_v01.png",
+      "x": 96,
+      "y": 212,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 78,
+      "id": "lyr_deco_14jl982",
+      "name": "木桶·24 #24",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_14jl982",
+      "exportFile": "deco/deco_barrel_0024_v01.png",
+      "x": 112,
+      "y": 211,
+      "scale": 1,
+      "family": "earth"
+    },
+    {
+      "order": 79,
+      "id": "bg_path",
+      "name": "背景·泥路",
+      "kind": "background",
+      "visible": true,
+      "opacity": 1,
+      "bg": "path",
+      "exportFile": "layers/bg_village_path_v01.png"
+    },
+    {
+      "order": 80,
+      "id": "bg_ground",
+      "name": "背景·草地",
+      "kind": "background",
+      "visible": true,
+      "opacity": 1,
+      "bg": "ground",
+      "exportFile": "layers/bg_village_ground_v01.png"
+    },
+    {
+      "order": 81,
+      "id": "bg_hills",
+      "name": "背景·草丘",
+      "kind": "background",
+      "visible": true,
+      "opacity": 1,
+      "bg": "hills",
+      "exportFile": "layers/bg_village_hills_v01.png"
+    },
+    {
+      "order": 82,
+      "id": "bg_mountains",
+      "name": "背景·远山",
+      "kind": "background",
+      "visible": true,
+      "opacity": 1,
+      "bg": "mountains",
+      "exportFile": "layers/bg_village_mountains_v01.png"
+    },
+    {
+      "order": 83,
+      "id": "lyr_deco_13w5zkh",
+      "name": "月亮·01 #01",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_13w5zkh",
+      "exportFile": "deco/deco_moon_0001_v01.png",
+      "x": 392,
+      "y": 16,
+      "scale": 1,
+      "family": "night"
+    },
+    {
+      "order": 84,
+      "id": "lyr_deco_13xcbs1",
+      "name": "像素云·02 #02",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_13xcbs1",
+      "exportFile": "deco/deco_cloud_0002_v01.png",
+      "x": 48,
+      "y": 20,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 85,
+      "id": "lyr_deco_13yj5vl",
+      "name": "像素云·03 #03",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_13yj5vl",
+      "exportFile": "deco/deco_cloud_0003_v01.png",
+      "x": 236,
+      "y": 12,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 86,
+      "id": "lyr_deco_13ziuc2",
+      "name": "像素云·04 #04",
+      "kind": "deco",
+      "visible": true,
+      "opacity": 1,
+      "decorationId": "deco_13ziuc2",
+      "exportFile": "deco/deco_cloud_0004_v01.png",
+      "x": 322,
+      "y": 42,
+      "scale": 1,
+      "family": "neutral"
+    },
+    {
+      "order": 87,
+      "id": "bg_sky",
+      "name": "背景·黄昏天空",
+      "kind": "background",
+      "visible": true,
+      "opacity": 1,
+      "bg": "sky",
+      "exportFile": "layers/bg_village_sky_v01.png"
+    }
+  ],
+  "decorations": [
+    {
+      "id": "deco_13w5zkh",
+      "blockId": "moon",
+      "name": "月亮·01",
+      "family": "night",
+      "x": 392,
+      "y": 16,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_13xcbs1",
+      "blockId": "cloud",
+      "name": "像素云·02",
+      "family": "neutral",
+      "x": 48,
+      "y": 20,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_13yj5vl",
+      "blockId": "cloud",
+      "name": "像素云·03",
+      "family": "neutral",
+      "x": 236,
+      "y": 12,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_13ziuc2",
+      "blockId": "cloud",
+      "name": "像素云·04",
+      "family": "neutral",
+      "x": 322,
+      "y": 42,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14092xh",
+      "blockId": "cottage",
+      "name": "村口小屋·05",
+      "family": "earth",
+      "x": 44,
+      "y": 170,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14173qw",
+      "blockId": "tree_oak",
+      "name": "橡树·06",
+      "family": "moss",
+      "x": 18,
+      "y": 166,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_1428b7a",
+      "blockId": "tree_oak",
+      "name": "橡树·07",
+      "family": "moss",
+      "x": 424,
+      "y": 162,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_143rl6",
+      "blockId": "tree_pine",
+      "name": "松树·08",
+      "family": "moss",
+      "x": 140,
+      "y": 170,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_1446gqq",
+      "blockId": "tree_pine",
+      "name": "松树·09",
+      "family": "moss",
+      "x": 330,
+      "y": 168,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_1456ehx",
+      "blockId": "tree_pine",
+      "name": "松树·10",
+      "family": "moss",
+      "x": 384,
+      "y": 176,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_146jr4t",
+      "blockId": "fence_seg",
+      "name": "栅栏段·11",
+      "family": "earth",
+      "x": 96,
+      "y": 202,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_147high",
+      "blockId": "fence_seg",
+      "name": "栅栏段·12",
+      "family": "earth",
+      "x": 107,
+      "y": 202,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_1482da2",
+      "blockId": "fence_seg",
+      "name": "栅栏段·13",
+      "family": "earth",
+      "x": 118,
+      "y": 202,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_149i2wk",
+      "blockId": "fence_seg",
+      "name": "栅栏段·14",
+      "family": "earth",
+      "x": 129,
+      "y": 202,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14aexpi",
+      "blockId": "fence_seg",
+      "name": "栅栏段·15",
+      "family": "earth",
+      "x": 344,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14b10yb",
+      "blockId": "fence_seg",
+      "name": "栅栏段·16",
+      "family": "earth",
+      "x": 355,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14c7mq5",
+      "blockId": "fence_seg",
+      "name": "栅栏段·17",
+      "family": "earth",
+      "x": 366,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14dbqvq",
+      "blockId": "fence_seg",
+      "name": "栅栏段·18",
+      "family": "earth",
+      "x": 377,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14eeuql",
+      "blockId": "signpost",
+      "name": "路牌·19",
+      "family": "earth",
+      "x": 292,
+      "y": 210,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14fhjxw",
+      "blockId": "lantern_post",
+      "name": "灯笼柱·20",
+      "family": "glow",
+      "x": 202,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14g9loo",
+      "blockId": "lantern_post",
+      "name": "灯笼柱·21",
+      "family": "glow",
+      "x": 276,
+      "y": 204,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14h9rob",
+      "blockId": "campfire",
+      "name": "篝火·22",
+      "family": "glow",
+      "x": 168,
+      "y": 220,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14idi7p",
+      "blockId": "crate",
+      "name": "木箱·23",
+      "family": "earth",
+      "x": 96,
+      "y": 212,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14jl982",
+      "blockId": "barrel",
+      "name": "木桶·24",
+      "family": "earth",
+      "x": 112,
+      "y": 211,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14ke8nf",
+      "blockId": "crate",
+      "name": "木箱·25",
+      "family": "earth",
+      "x": 70,
+      "y": 218,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14l4c31",
+      "blockId": "water_pool",
+      "name": "水洼·26",
+      "family": "water",
+      "x": 322,
+      "y": 236,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14mia9h",
+      "blockId": "lily",
+      "name": "睡莲·27",
+      "family": "water",
+      "x": 330,
+      "y": 234,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14nbvbp",
+      "blockId": "rock",
+      "name": "岩石·28",
+      "family": "earth",
+      "x": 52,
+      "y": 236,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14o6hqg",
+      "blockId": "rock",
+      "name": "岩石·29",
+      "family": "earth",
+      "x": 404,
+      "y": 238,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14p4su5",
+      "blockId": "rock",
+      "name": "岩石·30",
+      "family": "earth",
+      "x": 300,
+      "y": 244,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14qnw1",
+      "blockId": "bush",
+      "name": "灌木·31",
+      "family": "moss",
+      "x": 132,
+      "y": 238,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14r4yav",
+      "blockId": "bush",
+      "name": "灌木·32",
+      "family": "moss",
+      "x": 356,
+      "y": 244,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14s1i7g",
+      "blockId": "bush",
+      "name": "灌木·33",
+      "family": "moss",
+      "x": 186,
+      "y": 250,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14t9ge9",
+      "blockId": "reed",
+      "name": "芦苇·34",
+      "family": "moss",
+      "x": 312,
+      "y": 232,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14u7mgr",
+      "blockId": "reed",
+      "name": "芦苇·35",
+      "family": "moss",
+      "x": 352,
+      "y": 236,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14v7097",
+      "blockId": "crystal",
+      "name": "青碧水晶·36",
+      "family": "neutral",
+      "x": 420,
+      "y": 250,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14w8gd8",
+      "blockId": "mushroom",
+      "name": "蘑菇·37",
+      "family": "neutral",
+      "x": 150,
+      "y": 246,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14xeijl",
+      "blockId": "mushroom",
+      "name": "蘑菇·38",
+      "family": "neutral",
+      "x": 388,
+      "y": 252,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14yj36w",
+      "blockId": "flower_pink",
+      "name": "粉花·39",
+      "family": "neutral",
+      "x": 120,
+      "y": 252,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_14z47h5",
+      "blockId": "flower_yellow",
+      "name": "黄花·40",
+      "family": "neutral",
+      "x": 140,
+      "y": 258,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_150hj36",
+      "blockId": "flower_pink",
+      "name": "粉花·41",
+      "family": "neutral",
+      "x": 300,
+      "y": 258,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_151cuah",
+      "blockId": "flower_yellow",
+      "name": "黄花·42",
+      "family": "neutral",
+      "x": 320,
+      "y": 262,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_152cz8b",
+      "blockId": "grass_tuft",
+      "name": "草簇·43",
+      "family": "moss",
+      "x": 80,
+      "y": 258,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_1536s44",
+      "blockId": "grass_tuft",
+      "name": "草簇·44",
+      "family": "moss",
+      "x": 100,
+      "y": 262,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_154gwt0",
+      "blockId": "grass_tuft",
+      "name": "草簇·45",
+      "family": "moss",
+      "x": 200,
+      "y": 262,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_155gsdo",
+      "blockId": "grass_tuft",
+      "name": "草簇·46",
+      "family": "moss",
+      "x": 268,
+      "y": 260,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_156fd3u",
+      "blockId": "grass_tuft",
+      "name": "草簇·47",
+      "family": "moss",
+      "x": 440,
+      "y": 258,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15760jo",
+      "blockId": "fern",
+      "name": "蕨叶·48",
+      "family": "moss",
+      "x": 60,
+      "y": 252,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_158f1ew",
+      "blockId": "fern",
+      "name": "蕨叶·49",
+      "family": "moss",
+      "x": 430,
+      "y": 246,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_159isnb",
+      "blockId": "pebble",
+      "name": "碎石·50",
+      "family": "neutral",
+      "x": 220,
+      "y": 262,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15afhzo",
+      "blockId": "pebble",
+      "name": "碎石·51",
+      "family": "neutral",
+      "x": 260,
+      "y": 264,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15b9c0s",
+      "blockId": "flower_yellow",
+      "name": "黄花·52",
+      "family": "neutral",
+      "x": 147,
+      "y": 254,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15c36yn",
+      "blockId": "pebble",
+      "name": "碎石·53",
+      "family": "neutral",
+      "x": 346,
+      "y": 253,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15djcen",
+      "blockId": "grass_tuft",
+      "name": "草簇·54",
+      "family": "moss",
+      "x": 59,
+      "y": 256,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15eesnm",
+      "blockId": "pebble",
+      "name": "碎石·55",
+      "family": "neutral",
+      "x": 176,
+      "y": 261,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15fgvj5",
+      "blockId": "grass_tuft",
+      "name": "草簇·56",
+      "family": "moss",
+      "x": 466,
+      "y": 246,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15gjiv0",
+      "blockId": "fern",
+      "name": "蕨叶·57",
+      "family": "moss",
+      "x": 121,
+      "y": 251,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15hbzc5",
+      "blockId": "pebble",
+      "name": "碎石·58",
+      "family": "neutral",
+      "x": 343,
+      "y": 252,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15iizfy",
+      "blockId": "mushroom",
+      "name": "蘑菇·59",
+      "family": "neutral",
+      "x": 383,
+      "y": 241,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15jhoq4",
+      "blockId": "fern",
+      "name": "蕨叶·60",
+      "family": "moss",
+      "x": 160,
+      "y": 251,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15kgaeo",
+      "blockId": "fern",
+      "name": "蕨叶·61",
+      "family": "moss",
+      "x": 180,
+      "y": 249,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15lhqod",
+      "blockId": "fern",
+      "name": "蕨叶·62",
+      "family": "moss",
+      "x": 409,
+      "y": 248,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15m6k1n",
+      "blockId": "mushroom",
+      "name": "蘑菇·63",
+      "family": "neutral",
+      "x": 33,
+      "y": 257,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15nim83",
+      "blockId": "grass_tuft",
+      "name": "草簇·64",
+      "family": "moss",
+      "x": 422,
+      "y": 246,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15oboni",
+      "blockId": "fern",
+      "name": "蕨叶·65",
+      "family": "moss",
+      "x": 275,
+      "y": 261,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15p7rqt",
+      "blockId": "flower_pink",
+      "name": "粉花·66",
+      "family": "neutral",
+      "x": 406,
+      "y": 253,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15qkqs2",
+      "blockId": "flower_pink",
+      "name": "粉花·67",
+      "family": "neutral",
+      "x": 198,
+      "y": 257,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15r2vtr",
+      "blockId": "flower_yellow",
+      "name": "黄花·68",
+      "family": "neutral",
+      "x": 300,
+      "y": 258,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15sd990",
+      "blockId": "mushroom",
+      "name": "蘑菇·69",
+      "family": "neutral",
+      "x": 147,
+      "y": 248,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15texvl",
+      "blockId": "flower_pink",
+      "name": "粉花·70",
+      "family": "neutral",
+      "x": 144,
+      "y": 248,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15u3m31",
+      "blockId": "grass_tuft",
+      "name": "草簇·71",
+      "family": "moss",
+      "x": 310,
+      "y": 247,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15vd0vw",
+      "blockId": "mushroom",
+      "name": "蘑菇·72",
+      "family": "neutral",
+      "x": 447,
+      "y": 255,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15w1qmg",
+      "blockId": "mushroom",
+      "name": "蘑菇·73",
+      "family": "neutral",
+      "x": 213,
+      "y": 239,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15xgghp",
+      "blockId": "pebble",
+      "name": "碎石·74",
+      "family": "neutral",
+      "x": 387,
+      "y": 247,
+      "scale": 1,
+      "tint": null
+    },
+    {
+      "id": "deco_15y4b8c",
+      "blockId": "mushroom",
+      "name": "蘑菇·75",
+      "family": "neutral",
+      "x": 63,
+      "y": 263,
+      "scale": 1,
+      "tint": null
+    }
+  ],
+  "groups": [],
+  "particles": [
+    {
+      "id": "fx_fireflies_1",
+      "name": "萤火粒子层",
+      "kind": "particle",
+      "preset": "firefly",
+      "density": 72,
+      "spread": 78,
+      "speed": 1,
+      "colors": [
+        "#a7e08a",
+        "#ffd166",
+        "#fff3c4"
+      ],
+      "shape": "spark",
+      "cx": 240,
+      "cy": 206,
+      "visible": true,
+      "locked": false,
+      "opacity": 1
+    },
+    {
+      "id": "fx_embers_camp",
+      "name": "余烬粒子层",
+      "kind": "particle",
+      "preset": "ember",
+      "density": 42,
+      "spread": 42,
+      "speed": 1,
+      "colors": [
+        "#e08a1e",
+        "#f2b134",
+        "#ffd166"
+      ],
+      "shape": "square",
+      "cx": 173,
+      "cy": 226,
+      "visible": true,
+      "locked": false,
+      "opacity": 1
+    },
+    {
+      "id": "fx_petals_1",
+      "name": "花瓣粒子层",
+      "kind": "particle",
+      "preset": "petal",
+      "density": 38,
+      "spread": 210,
+      "speed": 0.9,
+      "colors": [
+        "#e879a8",
+        "#f4b8d4",
+        "#7fd8c4"
+      ],
+      "shape": "square",
+      "cx": 240,
+      "cy": 130,
+      "visible": true,
+      "locked": false,
+      "opacity": 1
+    }
+  ],
+  "runtime": {
+    "batchCount": 88,
+    "fps": 60
+  }
+}

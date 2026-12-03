@@ -1,0 +1,83 @@
+default fps/batches/decos: 60 88 75
+bug scenario: {"frame": 37, "overlay": true, "bugScenario": true, "orderArm": 5, "orderBody": 4, "armTop": 355, "bodyTop": 318, "ghostSeries": 5, "frame37Marked": true}
+fixed: {"orderArm": 4, "orderBody": 5, "armTop": 318, "bodyTop": 355, "fixed": true}
+real drag_to decorations: 75 -> 76 ok= True
+synthetic drag count: 77
+selfcheck allPass: True items: 14
+  [PASS] tech-stack :: ECharts 5.6 custom series × 双实例
+  [PASS] layout-three-pane :: 36 色 / 29 块
+  [PASS] spec-marked :: 36 colors
+  [PASS] add-block :: None
+  [PASS] reorder :: None
+  [PASS] merge-group :: batches 94→92
+  [PASS] merge-color-safe :: None
+  [PASS] merge-visible :: None
+  [PASS] particle-controls :: density 0–260
+  [PASS] limits :: 1200/1200 · 8/8
+  [PASS] performance :: FPS 60→60
+  [PASS] bug-frame37-repro :: None
+  [PASS] bug-frame37-fix :: None
+  [PASS] export-bundle :: 90 files / zip 0.2MB
+saved docs/验收自查报告.md from download: 验收自查报告.md
+export files written: 90
+zip saved: 224657 bytes
+stress: {"decos": 1200, "fxLayers": 8, "particles": 2080, "batches": 14} fps samples: [42, 39, 43, 43, 42, 41]
+
+=== HARVEST SUMMARY ===
+{
+  "steps": {
+    "default_fps": 60,
+    "default_batches": 88,
+    "default_decos": 75,
+    "bug": {
+      "frame": 37,
+      "overlay": true,
+      "bugScenario": true,
+      "orderArm": 5,
+      "orderBody": 4,
+      "armTop": 355,
+      "bodyTop": 318,
+      "ghostSeries": 5,
+      "frame37Marked": true
+    },
+    "fixed": {
+      "orderArm": 4,
+      "orderBody": 5,
+      "armTop": 318,
+      "bodyTop": 355,
+      "fixed": true
+    },
+    "drag": {
+      "realDragOk": true,
+      "afterSyntheticCount": 77
+    }
+  },
+  "stressPerf": {
+    "decorations": 1200,
+    "particleLayers": 8,
+    "particles": 960,
+    "batchesBeforeMerge": 1211,
+    "batchesAfterMerge": 14,
+    "fpsBeforeMerge": 57,
+    "fpsAfterMerge": 60,
+    "note": "压测初始（1200 装饰 / 8 粒子层，未合并）；合并 3 个同色系组，节省 1197 个绘制批次"
+  },
+  "stressMaxDensityFpsSamples": [
+    42,
+    39,
+    43,
+    43,
+    42,
+    41
+  ],
+  "stressCounts": {
+    "decos": 1200,
+    "fxLayers": 8,
+    "particles": 2080,
+    "batches": 14
+  },
+  "zip": {
+    "name": "pixel-scene-46911-资源包.zip",
+    "size": 224657
+  }
+}
