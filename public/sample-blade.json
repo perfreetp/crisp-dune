@@ -1,0 +1,24 @@
+{
+  "name": "示例叶片 B-45（导入模型）",
+  "length": 45,
+  "spar": { "halfWidthRatio": 0.09, "centerChord": 0.27 },
+  "stations": [
+    { "r": 0, "chord": 3.2, "twist": 12.5, "prebend": 0.0, "thickness": 1.0 },
+    { "r": 2.5, "chord": 3.6, "twist": 12.5, "prebend": 0.04, "thickness": 1.0 },
+    { "r": 6, "chord": 3.8, "twist": 11.0, "prebend": 0.12, "thickness": 0.6 },
+    { "r": 12, "chord": 3.5, "twist": 9.0, "prebend": 0.28, "thickness": 0.42 },
+    { "r": 20, "chord": 3.0, "twist": 6.5, "prebend": 0.55, "thickness": 0.32 },
+    { "r": 28, "chord": 2.4, "twist": 4.2, "prebend": 0.85, "thickness": 0.26 },
+    { "r": 35, "chord": 1.8, "twist": 2.4, "prebend": 1.15, "thickness": 0.22 },
+    { "r": 40, "chord": 1.2, "twist": 1.0, "prebend": 1.35, "thickness": 0.19 },
+    { "r": 43, "chord": 0.8, "twist": 0.4, "prebend": 1.45, "thickness": 0.18 },
+    { "r": 45, "chord": 0.4, "twist": 0.0, "prebend": 1.5, "thickness": 0.18 }
+  ],
+  "segments": [
+    { "id": "b1", "name": "叶根段 B1（0–6 m）", "rStart": 0, "rEnd": 6 },
+    { "id": "b2", "name": "过渡段 B2（6–12 m）", "rStart": 6, "rEnd": 12 },
+    { "id": "b3", "name": "主梁段 B3（12–25 m）", "rStart": 12, "rEnd": 25 },
+    { "id": "b4", "name": "外段 B4（25–38 m）", "rStart": 25, "rEnd": 38 },
+    { "id": "b5", "name": "叶尖段 B5（38–45 m）", "rStart": 38, "rEnd": 45 }
+  ]
+}
