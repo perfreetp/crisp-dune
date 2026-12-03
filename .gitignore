@@ -1,3 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+tests/export-check.zip
+tests/zipcheck/
+
 .env
 .env.*
 !.env.example
